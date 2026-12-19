@@ -1,0 +1,1418 @@
+﻿patient_id,diagnosis,timepoint,day,day_window,day_source,variable,value,value_text,unit,below_lod,lod,raw_value,source_sheet,source_cell,quality_flag,note
+BN01,ALL,baseline,,,,age,8.0,,năm,False,,8,Patient info,H13,,
+BN01,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm,6.46,,cells/µL,False,,6460,CART and B cell follow up,AX7,,đổi cells/mL -> cells/µL
+BN01,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm,1920.0,,cells/µL,False,,1920000,CART and B cell follow up,AY7,,đổi cells/mL -> cells/µL
+BN01,ALL,D180,180.0,±14,mốc theo lịch,bcell_bm,330.0,,cells/µL,False,,330000,CART and B cell follow up,AZ7,,đổi cells/mL -> cells/µL
+BN01,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm_pct,0.04,,%,False,,0.04,CART and B cell follow up,BB7,,
+BN01,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,3.91,,%,False,,3.91,CART and B cell follow up,BC7,,
+BN01,ALL,D180,180.0,±14,mốc theo lịch,bcell_bm_pct,2.88,,%,False,,2.88,CART and B cell follow up,BD7,,
+BN01,ALL,apheresis,,,không rõ ngày,bcell_pb,5.25,,cells/µL,False,,5250,CART and B cell follow up,E7,,đổi cells/mL -> cells/µL
+BN01,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,3.21,,cells/µL,False,,3210,CART and B cell follow up,F7,,đổi cells/mL -> cells/µL
+BN01,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,4.26,,cells/µL,False,,4260,CART and B cell follow up,G7,,đổi cells/mL -> cells/µL
+BN01,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb,1.21,,cells/µL,False,,1210,CART and B cell follow up,H7,,đổi cells/mL -> cells/µL
+BN01,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.15,,cells/µL,False,,150,CART and B cell follow up,I7,,đổi cells/mL -> cells/µL
+BN01,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,J7,,đổi cells/mL -> cells/µL
+BN01,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb,2.21,,cells/µL,False,,2210,CART and B cell follow up,K7,,đổi cells/mL -> cells/µL
+BN01,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.201,,cells/µL,False,,201,CART and B cell follow up,L7,,đổi cells/mL -> cells/µL
+BN01,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.101,,cells/µL,False,,101,CART and B cell follow up,M7,,đổi cells/mL -> cells/µL
+BN01,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.452,,cells/µL,False,,452,CART and B cell follow up,N7,,đổi cells/mL -> cells/µL
+BN01,ALL,D180,180.0,±14,mốc theo lịch,bcell_pb,3.41,,cells/µL,False,,3410,CART and B cell follow up,O7,,đổi cells/mL -> cells/µL
+BN01,ALL,apheresis,,,không rõ ngày,bcell_pb_pct,0.12,,%,False,,0.12,CART and B cell follow up,Q7,,
+BN01,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.11,,%,False,,0.11,CART and B cell follow up,R7,,
+BN01,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.19,,%,False,,0.19,CART and B cell follow up,S7,,
+BN01,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,T7,,
+BN01,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,U7,,
+BN01,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,V7,,
+BN01,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.05,,%,False,,0.05,CART and B cell follow up,W7,,
+BN01,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,X7,zero_reported,
+BN01,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,Y7,zero_reported,
+BN01,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,Z7,,
+BN01,ALL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,0.06,,%,False,,0.06,CART and B cell follow up,AA7,,
+BN01,ALL,pre,0.0,,mốc theo lịch,blast_bm,5.0,,%,False,,0.05,Clinical Raw data,W2,,đổi tỷ lệ -> %
+BN01,ALL,M1,30.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,X2,,đổi tỷ lệ -> %
+BN01,ALL,M3,90.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,Y2,,đổi tỷ lệ -> %
+BN01,ALL,M6,180.0,,mốc theo lịch,blast_bm,1.0,,%,False,,0.01,Clinical Raw data,Z2,,đổi tỷ lệ -> %
+BN01,ALL,D30,30.0,±2,mốc theo lịch,cart_bm,74.35191,,cells/µL,False,,74.35191,CART and B cell follow up,BE7,,
+BN01,ALL,D90,90.0,±14,mốc theo lịch,cart_bm,20.40552,,cells/µL,False,,20.40552,CART and B cell follow up,BF7,,
+BN01,ALL,D180,180.0,±14,mốc theo lịch,cart_bm,11.50299,,cells/µL,False,,11.50299,CART and B cell follow up,BG7,,
+BN01,ALL,D30,30.0,±2,mốc theo lịch,cart_bm_pct,3.4907,,%,False,,3.4907,CART and B cell follow up,BH7,,
+BN01,ALL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,0.7236,,%,False,,0.7236,CART and B cell follow up,BI7,,
+BN01,ALL,D180,180.0,±14,mốc theo lịch,cart_bm_pct,0.5557,,%,False,,0.5557,CART and B cell follow up,BJ7,,
+BN01,ALL,baseline,,,,cart_dose,2.09,,triệu tế bào/kg,False,,2.09,Hiệu quảSurvival,I11,,
+BN01,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,0.649635,,cells/µL,False,,0.649635,CART and B cell follow up,AC7,,
+BN01,ALL,D7,7.0,±1,mốc theo lịch,cart_pb,143.104964,,cells/µL,False,,143.104964,CART and B cell follow up,AD7,,
+BN01,ALL,D10,10.0,±1,mốc theo lịch,cart_pb,528.8581999999999,,cells/µL,False,,528.8581999999999,CART and B cell follow up,AE7,,
+BN01,ALL,D14,14.0,±2,mốc theo lịch,cart_pb,409.19,,cells/µL,False,,409.19,CART and B cell follow up,AF7,,
+BN01,ALL,D21,21.0,±2,mốc theo lịch,cart_pb,245.0,,cells/µL,False,,245,CART and B cell follow up,AG7,,
+BN01,ALL,D30,30.0,±2,mốc theo lịch,cart_pb,65.85747,,cells/µL,False,,65.85747,CART and B cell follow up,AH7,,
+BN01,ALL,D60,60.0,±2,mốc theo lịch,cart_pb,8.16966,,cells/µL,False,,8.16966,CART and B cell follow up,AI7,,
+BN01,ALL,D90,90.0,±14,mốc theo lịch,cart_pb,2.22042,,cells/µL,False,,2.22042,CART and B cell follow up,AJ7,,
+BN01,ALL,D180,180.0,±14,mốc theo lịch,cart_pb,7.66003,,cells/µL,False,,7.66003,CART and B cell follow up,AK7,,
+BN01,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.2415,,%,False,,0.2415,CART and B cell follow up,AM7,,
+BN01,ALL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,24.01,,%,False,,24.01,CART and B cell follow up,AN7,,
+BN01,ALL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,40.6814,,%,False,,40.6814,CART and B cell follow up,AO7,,
+BN01,ALL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,38.97,,%,False,,38.97,CART and B cell follow up,AP7,,
+BN01,ALL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,19.0,,%,False,,19,CART and B cell follow up,AQ7,,
+BN01,ALL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,3.0919,,%,False,,3.0919,CART and B cell follow up,AR7,,
+BN01,ALL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,0.6642,,%,False,,0.6642,CART and B cell follow up,AS7,,
+BN01,ALL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,0.1609,,%,False,,0.1609,CART and B cell follow up,AT7,,
+BN01,ALL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,0.4879,,%,False,,0.4879,CART and B cell follow up,AU7,,
+BN01,ALL,baseline,,,,crs_any,1.0,,0/1,False,,1,Clinical Raw data,AB2,,CRS độ >= 1
+BN01,ALL,baseline,,,,crs_duration,2.0,,ngày,False,,2 ngày,Clinical Raw data,AE2,,
+BN01,ALL,baseline,,,,crs_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AB2,,
+BN01,ALL,baseline,,,,crs_onset_day,6.0,,ngày,False,,D6,Clinical Raw data,AD2,,
+BN01,ALL,baseline,,,,death,0.0,,0/1,False,,có,Hiệu quảSurvival,P11,,
+BN01,ALL,baseline,,,,diagnosis,,ALL,,False,,ALL,Patient info,F13,,
+BN01,ALL,baseline,,,,disease_status,,Relapsed/Refractory,,False,,relap/ refac,Hiệu quảSurvival,F11,,
+BN01,ALL,baseline,,,,followup_days,628.0,,ngày,False,,,Hiệu quảSurvival,S11,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN01,ALL,baseline,,,,hospital_stay_post_infusion,31.0,,ngày,False,,,Clinical Raw data,J2:K2,,
+BN01,ALL,baseline,,,,hospital_stay_total,45.0,,ngày,False,,,Clinical Raw data,H2:K2,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN01,ALL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL2,,
+BN01,ALL,baseline,0.0,,baseline (trước truyền),igg,1308.3,,mg/dL,False,,1308.3,Hiệu quảSurvival,AA11,,
+BN01,ALL,follow_up,89.0,,ngày đo thực tế,igg,355.0,,mg/dL,False,,22/11/2023: 355,Hiệu quảSurvival,AB11,,
+BN01,ALL,follow_up,180.0,,ngày đo thực tế,igg,271.0,,mg/dL,False,,21/2/2024: 271,Hiệu quảSurvival,AB11,,
+BN01,ALL,follow_up,368.0,,ngày đo thực tế,igg,277.0,,mg/dL,False,,27/8/2024: 277,Hiệu quảSurvival,AB11,,
+BN01,ALL,follow_up,568.0,,ngày đo thực tế,igg,460.0,,mg/dL,False,,15/3/2025: 460,Hiệu quảSurvival,AB11,,
+BN01,ALL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD11,,hồi phục khi IgG > 700 mg/dL
+BN01,ALL,il6_peak,,,không rõ ngày,il6,109.0,,pg/mL,False,,109,Clinical Raw data,AI2,,
+BN01,ALL,il6_pre,-1.0,,quy ước D-1,il6,1.5,,pg/mL,True,1.5,< 1.50,Clinical Raw data,AF2,,"dưới ngưỡng phát hiện, lưu giá trị = ngưỡng"
+BN01,ALL,il6_crs_onset,6.0,,ngày khởi phát CRS,il6,31.0,,pg/mL,False,,31,Clinical Raw data,AG2,,
+BN01,ALL,il6_crs_end,8.0,,khởi phát + thời gian CRS,il6,20.0,,pg/mL,False,,20,Clinical Raw data,AJ2,,
+BN01,ALL,il6_pre_toci,8.0,,khởi phát + giờ dùng Toci,il6,65.0,,pg/mL,False,,65,Clinical Raw data,AH2,,
+BN01,ALL,M3,90.0,,mốc theo lịch,mrd,0.001,,chưa rõ,False,,0.001,Hiệu quảSurvival,W11,unit_unclear,
+BN01,ALL,M6,180.0,,mốc theo lịch,mrd,0.0001,,chưa rõ,False,,0.0001,Hiệu quảSurvival,X11,unit_unclear,
+BN01,ALL,baseline,,,,n_prior_lines,3.0,,phác đồ,False,,3,Hiệu quảSurvival,G11,,
+BN01,ALL,baseline,,,,os_days,628.0,,ngày,False,,,Hiệu quảSurvival,S11,,
+BN01,ALL,baseline,,,,os_event,0.0,,0/1,False,,,Hiệu quảSurvival,R11,,
+BN01,ALL,baseline,,,,outcome_group,,Durable CR,,False,,,Hiệu quảSurvival,K11:N11,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN01,ALL,baseline,,,kiểm duyệt tại ngày khóa số liệu,pfs_days,628.0,,ngày,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN01,ALL,baseline,,,,pfs_event,0.0,,0/1,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN01,ALL,D30,30.0,±2,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,J11,,
+BN01,ALL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K11,,
+BN01,ALL,D180,180.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,L11,,
+BN01,ALL,baseline,,,,sex,,Male,,False,,Male,Patient info,I13,,
+BN01,ALL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR2,,
+BN01,ALL,baseline,,,,temp_max,39.3,,°C,False,,39.3,Clinical Raw data,AK2,,nhiệt độ cao nhất trong đợt CRS
+BN01,ALL,baseline,,,,toci_hours_after_crs,48.0,,giờ,False,,48,Clinical Raw data,AO2,,
+BN01,ALL,baseline,,,,tocilizumab,1.0,,0/1,False,,Có,Clinical Raw data,AM2,,
+BN01,ALL,baseline,,,,tocilizumab_dose,1.0,,chưa rõ,False,,1,Clinical Raw data,AN2,unit_unclear,file không ghi đơn vị (có thể là số liều)
+BN01,ALL,baseline,,,,tumor_size_pre,,NA,,False,,NA,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN03,ALL,baseline,,,,age,12.0,,năm,False,,12,Patient info,H14,,
+BN03,ALL,apheresis,,,không rõ ngày,bcell_bm,125.0,,cells/µL,False,,125000,CART and B cell follow up,AW9,,đổi cells/mL -> cells/µL
+BN03,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm,0.301,,cells/µL,False,,301,CART and B cell follow up,AX9,,đổi cells/mL -> cells/µL
+BN03,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm,36.1,,cells/µL,False,,36100,CART and B cell follow up,AY9,,đổi cells/mL -> cells/µL
+BN03,ALL,D180,180.0,±14,mốc theo lịch,bcell_bm,0.501,,cells/µL,False,,501,CART and B cell follow up,AZ9,,đổi cells/mL -> cells/µL
+BN03,ALL,apheresis,,,không rõ ngày,bcell_bm_pct,4.1,,%,False,,4.1,CART and B cell follow up,BA9,,
+BN03,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm_pct,0.01,,%,False,,0.01,CART and B cell follow up,BB9,,
+BN03,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.02,,%,False,,0.02,CART and B cell follow up,BC9,,
+BN03,ALL,D180,180.0,±14,mốc theo lịch,bcell_bm_pct,0.02,,%,False,,0.02,CART and B cell follow up,BD9,,
+BN03,ALL,apheresis,,,không rõ ngày,bcell_pb,3.0100000000000002,,cells/µL,False,,3010,CART and B cell follow up,E9,,đổi cells/mL -> cells/µL
+BN03,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,6.51,,cells/µL,False,,6510,CART and B cell follow up,F9,,đổi cells/mL -> cells/µL
+BN03,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,2.0,,cells/µL,False,,2000,CART and B cell follow up,G9,,đổi cells/mL -> cells/µL
+BN03,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.451,,cells/µL,False,,451,CART and B cell follow up,H9,,đổi cells/mL -> cells/µL
+BN03,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,I9,,đổi cells/mL -> cells/µL
+BN03,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.0502,,cells/µL,False,,50.2,CART and B cell follow up,J9,,đổi cells/mL -> cells/µL
+BN03,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.0503,,cells/µL,False,,50.3,CART and B cell follow up,K9,,đổi cells/mL -> cells/µL
+BN03,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.050100000000000006,,cells/µL,False,,50.1,CART and B cell follow up,L9,,đổi cells/mL -> cells/µL
+BN03,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,M9,zero_reported,đổi cells/mL -> cells/µL
+BN03,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb,4.32,,cells/µL,False,,4320,CART and B cell follow up,N9,,đổi cells/mL -> cells/µL
+BN03,ALL,D180,180.0,±14,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,O9,zero_reported,đổi cells/mL -> cells/µL
+BN03,ALL,apheresis,,,không rõ ngày,bcell_pb_pct,0.11,,%,False,,0.11,CART and B cell follow up,Q9,,
+BN03,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.34,,%,False,,0.34,CART and B cell follow up,R9,,
+BN03,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.06,,%,False,,0.06,CART and B cell follow up,S9,,
+BN03,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,T9,,
+BN03,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,U9,,
+BN03,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,V9,,
+BN03,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,W9,zero_reported,
+BN03,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,X9,zero_reported,
+BN03,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,Y9,zero_reported,
+BN03,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,Z9,,
+BN03,ALL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,AA9,zero_reported,
+BN03,ALL,pre,0.0,,mốc theo lịch,blast_bm,10.0,,%,False,,0.1,Clinical Raw data,W3,,đổi tỷ lệ -> %
+BN03,ALL,M1,30.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,X3,,đổi tỷ lệ -> %
+BN03,ALL,M3,90.0,,mốc theo lịch,blast_bm,88.0,,%,False,,0.88,Clinical Raw data,Y3,,đổi tỷ lệ -> %
+BN03,ALL,D30,30.0,±2,mốc theo lịch,cart_bm,6.081444,,cells/µL,False,,6.081444,CART and B cell follow up,BE9,,
+BN03,ALL,D90,90.0,±14,mốc theo lịch,cart_bm,24.546,,cells/µL,False,,24.546,CART and B cell follow up,BF9,,
+BN03,ALL,D180,180.0,±14,mốc theo lịch,cart_bm,2.03,,cells/µL,False,,2.03,CART and B cell follow up,BG9,,
+BN03,ALL,D30,30.0,±2,mốc theo lịch,cart_bm_pct,0.8891,,%,False,,0.8891,CART and B cell follow up,BH9,,
+BN03,ALL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,0.8182,,%,False,,0.8182,CART and B cell follow up,BI9,,
+BN03,ALL,D180,180.0,±14,mốc theo lịch,cart_bm_pct,0.36,,%,False,,0.36,CART and B cell follow up,BJ9,,
+BN03,ALL,baseline,,,,cart_dose,1.84,,triệu tế bào/kg,False,,1.84,Hiệu quảSurvival,I12,,
+BN03,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,3.460248,,cells/µL,False,,3.460248,CART and B cell follow up,AC9,,
+BN03,ALL,D7,7.0,±1,mốc theo lịch,cart_pb,14.082828000000001,,cells/µL,False,,14.082828000000001,CART and B cell follow up,AD9,,
+BN03,ALL,D10,10.0,±1,mốc theo lịch,cart_pb,331.866,,cells/µL,False,,331.866,CART and B cell follow up,AE9,,
+BN03,ALL,D14,14.0,±2,mốc theo lịch,cart_pb,16.1525,,cells/µL,False,,16.1525,CART and B cell follow up,AF9,,
+BN03,ALL,D21,21.0,±2,mốc theo lịch,cart_pb,11.67,,cells/µL,False,,11.67,CART and B cell follow up,AG9,,
+BN03,ALL,D30,30.0,±2,mốc theo lịch,cart_pb,4.414696,,cells/µL,False,,4.414696,CART and B cell follow up,AH9,,
+BN03,ALL,D60,60.0,±2,mốc theo lịch,cart_pb,2.79423,,cells/µL,False,,2.79423,CART and B cell follow up,AI9,,
+BN03,ALL,D90,90.0,±14,mốc theo lịch,cart_pb,3.15027,,cells/µL,False,,3.15027,CART and B cell follow up,AJ9,,
+BN03,ALL,D180,180.0,±14,mốc theo lịch,cart_pb,2.181433,,cells/µL,False,,2.181433,CART and B cell follow up,AK9,,
+BN03,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.8738,,%,False,,0.8738,CART and B cell follow up,AM9,,
+BN03,ALL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,5.9673,,%,False,,5.9673,CART and B cell follow up,AN9,,
+BN03,ALL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,35.8,,%,False,,35.8,CART and B cell follow up,AO9,,
+BN03,ALL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,6.46,,%,False,,6.46,CART and B cell follow up,AP9,,
+BN03,ALL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,2.75,,%,False,,2.75,CART and B cell follow up,AQ9,,
+BN03,ALL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,0.7718,,%,False,,0.7718,CART and B cell follow up,AR9,,
+BN03,ALL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,0.3537,,%,False,,0.3537,CART and B cell follow up,AS9,,
+BN03,ALL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,0.1207,,%,False,,0.1207,CART and B cell follow up,AT9,,
+BN03,ALL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,0.4171,,%,False,,0.4171,CART and B cell follow up,AU9,,
+BN03,ALL,baseline,,,,crs_any,1.0,,0/1,False,,2,Clinical Raw data,AB3,,CRS độ >= 1
+BN03,ALL,baseline,,,,crs_duration,1.0,,ngày,False,,1 ngày,Clinical Raw data,AE3,,
+BN03,ALL,baseline,,,,crs_grade,2.0,,độ ASTCT,False,,2,Clinical Raw data,AB3,,
+BN03,ALL,baseline,,,,crs_onset_day,1.0,,ngày,False,,D1,Clinical Raw data,AD3,,
+BN03,ALL,baseline,,,,death,1.0,,0/1,False,,2025-02-25,Hiệu quảSurvival,R12,,
+BN03,ALL,baseline,,,,death_cause,,Bệnh tiến triển,,False,,tử vong (25-Feb-2025 bệnh tiến triển),Hiệu quảSurvival,M12,,
+BN03,ALL,baseline,,,,death_day,510.0,,ngày,False,,2025-02-25,Hiệu quảSurvival,R12,,
+BN03,ALL,baseline,,,,diagnosis,,ALL,,False,,ALL,Patient info,F14,,
+BN03,ALL,baseline,,,,disease_status,,Relapsed/Refractory,,False,,relap/ refac,Hiệu quảSurvival,F12,,
+BN03,ALL,baseline,,,,followup_days,510.0,,ngày,False,,,Hiệu quảSurvival,S12,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN03,ALL,baseline,,,,hospital_stay_post_infusion,30.0,,ngày,False,,,Clinical Raw data,J3:K3,,
+BN03,ALL,baseline,,,,hospital_stay_total,44.0,,ngày,False,,,Clinical Raw data,H3:K3,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN03,ALL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL3,,
+BN03,ALL,baseline,0.0,,baseline (trước truyền),igg,679.0,,mg/dL,False,,679,Hiệu quảSurvival,AA12,,
+BN03,ALL,follow_up,62.0,,ngày đo thực tế,igg,434.0,,mg/dL,False,,5/12/2023: 434,Hiệu quảSurvival,AB12,,
+BN03,ALL,follow_up,91.0,,ngày đo thực tế,igg,286.0,,mg/dL,False,,3/1/2024: 286,Hiệu quảSurvival,AB12,,
+BN03,ALL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD12,,hồi phục khi IgG > 700 mg/dL
+BN03,ALL,il6_peak,,,không rõ ngày,il6,28.0,,pg/mL,False,,28,Clinical Raw data,AI3,,
+BN03,ALL,il6_pre,-1.0,,quy ước D-1,il6,2.0,,pg/mL,False,,2,Clinical Raw data,AF3,,
+BN03,ALL,il6_crs_onset,1.0,,ngày khởi phát CRS,il6,28.0,,pg/mL,False,,28,Clinical Raw data,AG3,,
+BN03,ALL,il6_pre_toci,1.0416666666666667,,khởi phát + giờ dùng Toci,il6,28.0,,pg/mL,False,,28,Clinical Raw data,AH3,,
+BN03,ALL,il6_crs_end,2.0,,khởi phát + thời gian CRS,il6,21.0,,pg/mL,False,,21,Clinical Raw data,AJ3,,
+BN03,ALL,pre,0.0,,mốc theo lịch,mrd,0.0015,,chưa rõ,False,,0.0015,Hiệu quảSurvival,U12,unit_unclear,
+BN03,ALL,M1,30.0,,mốc theo lịch,mrd,0.0012,,chưa rõ,False,,0.0012,Hiệu quảSurvival,V12,unit_unclear,
+BN03,ALL,M3,90.0,,mốc theo lịch,mrd,,Bệnh tái phát,,False,,Bệnh tái phát,Hiệu quảSurvival,W12,text_value,"ô ghi chữ, giữ nguyên"
+BN03,ALL,baseline,,,,n_prior_lines,3.0,,phác đồ,False,,3,Hiệu quảSurvival,G12,,
+BN03,ALL,baseline,,,,os_days,510.0,,ngày,False,,,Hiệu quảSurvival,S12,,
+BN03,ALL,baseline,,,,os_event,1.0,,0/1,False,,,Hiệu quảSurvival,R12,,
+BN03,ALL,baseline,,,,outcome_group,,Relapse,,False,,,Hiệu quảSurvival,K12:N12,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN03,ALL,baseline,,,ngày tái phát,pfs_days,91.0,,ngày,False,,,Hiệu quảSurvival,,,ngày tái phát
+BN03,ALL,baseline,,,,pfs_event,1.0,,0/1,False,,,Hiệu quảSurvival,,,ngày tái phát
+BN03,ALL,baseline,,,,relapse_day,91.0,,ngày,False,,2024-01-03,Hiệu quảSurvival,N12,conflict,Clinical!AU3 bị đảo ngày/tháng (2024-03-01)
+BN03,ALL,D30,30.0,±2,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,J12,,
+BN03,ALL,D90,90.0,±14,mốc theo lịch,response,,Relapse,,False,,tái phát,Hiệu quảSurvival,K12,,
+BN03,ALL,D180,180.0,±14,mốc theo lịch,response,,Relapse,,False,,_x0008_tái phát,Hiệu quảSurvival,L12,,đã bỏ ký tự điều khiển
+BN03,ALL,baseline,,,,sex,,Male,,False,,Male,Patient info,I14,,
+BN03,ALL,baseline,,,,steroid,1.0,,0/1,False,,có,Clinical Raw data,AR3,,
+BN03,ALL,baseline,,,,temp_max,38.3,,°C,False,,38.3,Clinical Raw data,AK3,,nhiệt độ cao nhất trong đợt CRS
+BN03,ALL,baseline,,,,toci_hours_after_crs,1.0,,giờ,False,,1,Clinical Raw data,AO3,,
+BN03,ALL,baseline,,,,tocilizumab,1.0,,0/1,False,,Có,Clinical Raw data,AM3,,
+BN03,ALL,baseline,,,,tocilizumab_dose,1.0,,chưa rõ,False,,1,Clinical Raw data,AN3,unit_unclear,file không ghi đơn vị (có thể là số liều)
+BN03,ALL,baseline,,,,tumor_size_pre,,NA,,False,,NA,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN05,NHL,baseline,,,,age,35.0,,năm,False,,35,Patient info,H5,,
+BN05,NHL,apheresis,,,không rõ ngày,bcell_bm,56.1,,cells/µL,False,,56100,CART and B cell follow up,AW11,,đổi cells/mL -> cells/µL
+BN05,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm,1.8,,cells/µL,False,,1800,CART and B cell follow up,AY11,,đổi cells/mL -> cells/µL
+BN05,NHL,apheresis,,,không rõ ngày,bcell_bm_pct,0.67,,%,False,,0.67,CART and B cell follow up,BA11,,
+BN05,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.03,,%,False,,0.03,CART and B cell follow up,BC11,,
+BN05,NHL,apheresis,,,không rõ ngày,bcell_pb,57.0,,cells/µL,False,,57000,CART and B cell follow up,E11,,đổi cells/mL -> cells/µL
+BN05,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,22.3,,cells/µL,False,,22300,CART and B cell follow up,F11,,đổi cells/mL -> cells/µL
+BN05,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,12.6,,cells/µL,False,,12600,CART and B cell follow up,G11,,đổi cells/mL -> cells/µL
+BN05,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.050100000000000006,,cells/µL,False,,50.1,CART and B cell follow up,H11,,đổi cells/mL -> cells/µL
+BN05,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,I11,zero_reported,đổi cells/mL -> cells/µL
+BN05,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,J11,zero_reported,đổi cells/mL -> cells/µL
+BN05,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.35100000000000003,,cells/µL,False,,351,CART and B cell follow up,K11,,đổi cells/mL -> cells/µL
+BN05,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.652,,cells/µL,False,,652,CART and B cell follow up,L11,,đổi cells/mL -> cells/µL
+BN05,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.050100000000000006,,cells/µL,False,,50.1,CART and B cell follow up,M11,,đổi cells/mL -> cells/µL
+BN05,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.15,,cells/µL,False,,150,CART and B cell follow up,N11,,đổi cells/mL -> cells/µL
+BN05,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,O11,,đổi cells/mL -> cells/µL
+BN05,NHL,apheresis,,,không rõ ngày,bcell_pb_pct,0.63,,%,False,,0.63,CART and B cell follow up,Q11,,
+BN05,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,1.38,,%,False,,1.38,CART and B cell follow up,R11,,
+BN05,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,3.17,,%,False,,3.17,CART and B cell follow up,S11,,
+BN05,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,T11,zero_reported,
+BN05,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,U11,zero_reported,
+BN05,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,V11,zero_reported,
+BN05,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,W11,,
+BN05,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,X11,,
+BN05,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,Y11,zero_reported,
+BN05,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,Z11,zero_reported,
+BN05,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,AA11,,
+BN05,NHL,D90,90.0,±14,mốc theo lịch,cart_bm,11.22,,cells/µL,False,,11.22,CART and B cell follow up,BF11,,
+BN05,NHL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,0.61,,%,False,,0.61,CART and B cell follow up,BI11,,
+BN05,NHL,baseline,,,,cart_dose,1.85,,triệu tế bào/kg,False,,1.85,Hiệu quảSurvival,I3,,
+BN05,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,0.44560500000000003,,cells/µL,False,,0.44560500000000003,CART and B cell follow up,AC11,,
+BN05,NHL,D7,7.0,±1,mốc theo lịch,cart_pb,3617.98752,,cells/µL,False,,3617.98752,CART and B cell follow up,AD11,,
+BN05,NHL,D10,10.0,±1,mốc theo lịch,cart_pb,6529.32,,cells/µL,False,,6529.32,CART and B cell follow up,AE11,,
+BN05,NHL,D14,14.0,±2,mốc theo lịch,cart_pb,1992.81,,cells/µL,False,,1992.81,CART and B cell follow up,AF11,,
+BN05,NHL,D21,21.0,±2,mốc theo lịch,cart_pb,734.51637,,cells/µL,False,,734.51637,CART and B cell follow up,AG11,,
+BN05,NHL,D30,30.0,±2,mốc theo lịch,cart_pb,273.96515000000005,,cells/µL,False,,273.96515000000005,CART and B cell follow up,AH11,,
+BN05,NHL,D60,60.0,±2,mốc theo lịch,cart_pb,5.915591999999999,,cells/µL,False,,5.915591999999999,CART and B cell follow up,AI11,,
+BN05,NHL,D90,90.0,±14,mốc theo lịch,cart_pb,7.69338,,cells/µL,False,,7.69338,CART and B cell follow up,AJ11,,
+BN05,NHL,D180,180.0,±14,mốc theo lịch,cart_pb,0.25181,,cells/µL,False,,0.25181,CART and B cell follow up,AK11,,
+BN05,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.2435,,%,False,,0.2435,CART and B cell follow up,AM11,,
+BN05,NHL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,92.2956,,%,False,,92.2956,CART and B cell follow up,AN11,,
+BN05,NHL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,91.06,,%,False,,91.06,CART and B cell follow up,AO11,,
+BN05,NHL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,71.94,,%,False,,71.94,CART and B cell follow up,AP11,,
+BN05,NHL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,41.4981,,%,False,,41.4981,CART and B cell follow up,AQ11,,
+BN05,NHL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,6.3565,,%,False,,6.3565,CART and B cell follow up,AR11,,
+BN05,NHL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,5.7996,,%,False,,5.7996,CART and B cell follow up,AS11,,
+BN05,NHL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,0.4749,,%,False,,0.4749,CART and B cell follow up,AT11,,
+BN05,NHL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,0.07,,%,False,,0.07,CART and B cell follow up,AU11,,
+BN05,NHL,baseline,,,,crs_any,1.0,,0/1,False,,3,Clinical Raw data,AB10,,CRS độ >= 1
+BN05,NHL,baseline,,,,crs_duration,10.0,,ngày,False,,10 ngày,Clinical Raw data,AE10,,
+BN05,NHL,baseline,,,,crs_grade,3.0,,độ ASTCT,False,,3,Clinical Raw data,AB10,,
+BN05,NHL,baseline,,,,crs_onset_day,1.0,,ngày,False,,D1,Clinical Raw data,AD10,,
+BN05,NHL,baseline,,,,death,1.0,,0/1,False,,2024-06-19,Hiệu quảSurvival,R3,,
+BN05,NHL,baseline,,,,death_cause,,COVID-19,,False,,tử vong (19-Jun-2024 do covid),Hiệu quảSurvival,M3,,
+BN05,NHL,baseline,,,,death_day,221.0,,ngày,False,,2024-06-19,Hiệu quảSurvival,R3,,
+BN05,NHL,baseline,,,,diagnosis,,NHL,,False,,NHL,Patient info,F5,,
+BN05,NHL,baseline,,,,disease_status,,Refractory,,False,,refact,Hiệu quảSurvival,F3,,
+BN05,NHL,baseline,,,,followup_days,221.0,,ngày,False,,,Hiệu quảSurvival,S3,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN05,NHL,baseline,,,,hospital_stay_post_infusion,23.0,,ngày,False,,,Clinical Raw data,J10:K10,,
+BN05,NHL,baseline,,,,hospital_stay_total,33.0,,ngày,False,,,Clinical Raw data,H10:K10,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN05,NHL,baseline,,,,icans_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AL10,,
+BN05,NHL,baseline,0.0,,baseline (trước truyền),igg,687.3,,mg/dL,False,,687.3,Hiệu quảSurvival,AA3,,
+BN05,NHL,follow_up,31.0,,ngày đo thực tế,igg,450.0,,mg/dL,False,,12/12/2023: 450,Hiệu quảSurvival,AB3,,
+BN05,NHL,follow_up,44.0,,ngày đo thực tế,igg,361.0,,mg/dL,False,,25/12/2023: 361,Hiệu quảSurvival,AB3,,
+BN05,NHL,follow_up,52.0,,ngày đo thực tế,igg,675.0,,mg/dL,False,,2/1/2024: 675,Hiệu quảSurvival,AB3,,
+BN05,NHL,follow_up,75.0,,ngày đo thực tế,igg,380.0,,mg/dL,False,,25/1/2024: 380,Hiệu quảSurvival,AB3,,
+BN05,NHL,follow_up,180.0,,ngày đo thực tế,igg,120.0,,mg/dL,False,,9/5/2024: 120,Hiệu quảSurvival,AB3,,
+BN05,NHL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD3,,hồi phục khi IgG > 700 mg/dL
+BN05,NHL,il6_peak,,,không rõ ngày,il6,5820.0,,pg/mL,False,,5820,Clinical Raw data,AI10,,
+BN05,NHL,il6_pre,-1.0,,quy ước D-1,il6,23.0,,pg/mL,False,,23,Clinical Raw data,AF10,,
+BN05,NHL,il6_crs_onset,1.0,,ngày khởi phát CRS,il6,10.0,,pg/mL,False,,10,Clinical Raw data,AG10,,
+BN05,NHL,il6_pre_toci,2.0,,khởi phát + giờ dùng Toci,il6,154.0,,pg/mL,False,,154,Clinical Raw data,AH10,,
+BN05,NHL,il6_crs_end,11.0,,khởi phát + thời gian CRS,il6,96.0,,pg/mL,False,,96,Clinical Raw data,AJ10,,
+BN05,NHL,baseline,,,,n_prior_lines,2.0,,phác đồ,False,,2,Hiệu quảSurvival,G3,,
+BN05,NHL,baseline,,,,os_days,221.0,,ngày,False,,,Hiệu quảSurvival,S3,,
+BN05,NHL,baseline,,,,os_event,1.0,,0/1,False,,,Hiệu quảSurvival,R3,,
+BN05,NHL,baseline,,,,outcome_group,,Refractory,,False,,,Hiệu quảSurvival,K3:N3,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN05,NHL,baseline,,,không đáp ứng ở mốc D90 (ngày theo lịch),pfs_days,90.0,,ngày,False,,,Hiệu quảSurvival,,,không đáp ứng ở mốc D90 (ngày theo lịch)
+BN05,NHL,baseline,,,,pfs_event,1.0,,0/1,False,,,Hiệu quảSurvival,,,không đáp ứng ở mốc D90 (ngày theo lịch)
+BN05,NHL,D90,90.0,±14,mốc theo lịch,response,,No response,,False,,No response,Hiệu quảSurvival,K3,,
+BN05,NHL,D180,180.0,±14,mốc theo lịch,response,,No response,,False,,No response,Hiệu quảSurvival,L3,,
+BN05,NHL,baseline,,,,sex,,Male,,False,,Male,Patient info,I5,,
+BN05,NHL,baseline,,,,steroid,1.0,,0/1,False,,có,Clinical Raw data,AR10,,
+BN05,NHL,baseline,,,,temp_max,40.5,,°C,False,,40.5,Clinical Raw data,AK10,,nhiệt độ cao nhất trong đợt CRS
+BN05,NHL,baseline,,,,toci_hours_after_crs,24.0,,giờ,False,,24,Clinical Raw data,AO10,,
+BN05,NHL,baseline,,,,tocilizumab,1.0,,0/1,False,,Có,Clinical Raw data,AM10,,
+BN05,NHL,baseline,,,,tocilizumab_dose,17.0,,chưa rõ,False,,17,Clinical Raw data,AN10,unit_unclear,file không ghi đơn vị (có thể là số liều)
+BN05,NHL,baseline,,,,tumor_size_pre,,117 x 81 mm,,False,,117 x 81 mm,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN06,ALL,baseline,,,,age,5.0,,năm,False,,5,Patient info,H15,,
+BN06,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm,7.22,,cells/µL,False,,7220,CART and B cell follow up,AX12,,đổi cells/mL -> cells/µL
+BN06,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm,2.2600000000000002,,cells/µL,False,,2260,CART and B cell follow up,AY12,,đổi cells/mL -> cells/µL
+BN06,ALL,D180,180.0,±14,mốc theo lịch,bcell_bm,8200.0,,cells/µL,False,,8200000,CART and B cell follow up,AZ12,,đổi cells/mL -> cells/µL
+BN06,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm_pct,0.03,,%,False,,0.03,CART and B cell follow up,BB12,,
+BN06,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.02,,%,False,,0.02,CART and B cell follow up,BC12,,
+BN06,ALL,D180,180.0,±14,mốc theo lịch,bcell_bm_pct,21.5,,%,False,,21.5,CART and B cell follow up,BD12,,
+BN06,ALL,apheresis,,,không rõ ngày,bcell_pb,332.0,,cells/µL,False,,332000,CART and B cell follow up,E12,,đổi cells/mL -> cells/µL
+BN06,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,16.7,,cells/µL,False,,16700,CART and B cell follow up,F12,,đổi cells/mL -> cells/µL
+BN06,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,23.2,,cells/µL,False,,23200,CART and B cell follow up,G12,,đổi cells/mL -> cells/µL
+BN06,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.0502,,cells/µL,False,,50.2,CART and B cell follow up,H12,,đổi cells/mL -> cells/µL
+BN06,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.15,,cells/µL,False,,150,CART and B cell follow up,I12,,đổi cells/mL -> cells/µL
+BN06,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.15,,cells/µL,False,,150,CART and B cell follow up,J12,,đổi cells/mL -> cells/µL
+BN06,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,K12,zero_reported,đổi cells/mL -> cells/µL
+BN06,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,L12,,đổi cells/mL -> cells/µL
+BN06,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.402,,cells/µL,False,,402,CART and B cell follow up,M12,,đổi cells/mL -> cells/µL
+BN06,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.201,,cells/µL,False,,201,CART and B cell follow up,N12,,đổi cells/mL -> cells/µL
+BN06,ALL,D180,180.0,±14,mốc theo lịch,bcell_pb,142.0,,cells/µL,False,,142000,CART and B cell follow up,O12,,đổi cells/mL -> cells/µL
+BN06,ALL,apheresis,,,không rõ ngày,bcell_pb_pct,5.43,,%,False,,5.43,CART and B cell follow up,Q12,,
+BN06,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,1.08,,%,False,,1.08,CART and B cell follow up,R12,,
+BN06,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,1.23,,%,False,,1.23,CART and B cell follow up,S12,,
+BN06,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,T12,,
+BN06,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,U12,,
+BN06,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,V12,,
+BN06,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,W12,zero_reported,
+BN06,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,X12,zero_reported,
+BN06,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,Y12,,
+BN06,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,Z12,,
+BN06,ALL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,2.2,,%,False,,2.2,CART and B cell follow up,AA12,,
+BN06,ALL,pre,0.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,W4,,đổi tỷ lệ -> %
+BN06,ALL,M1,30.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,X4,,đổi tỷ lệ -> %
+BN06,ALL,M3,90.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,Y4,,đổi tỷ lệ -> %
+BN06,ALL,M6,180.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,Z4,,đổi tỷ lệ -> %
+BN06,ALL,D30,30.0,±2,mốc theo lịch,cart_bm,163.4094,,cells/µL,False,,163.4094,CART and B cell follow up,BE12,,
+BN06,ALL,D90,90.0,±14,mốc theo lịch,cart_bm,20.16372,,cells/µL,False,,20.16372,CART and B cell follow up,BF12,,
+BN06,ALL,D180,180.0,±14,mốc theo lịch,cart_bm,7.04282,,cells/µL,False,,7.04282,CART and B cell follow up,BG12,,
+BN06,ALL,D30,30.0,±2,mốc theo lịch,cart_bm_pct,8.253,,%,False,,8.253,CART and B cell follow up,BH12,,
+BN06,ALL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,0.8922,,%,False,,0.8922,CART and B cell follow up,BI12,,
+BN06,ALL,D180,180.0,±14,mốc theo lịch,cart_bm_pct,0.2018,,%,False,,0.2018,CART and B cell follow up,BJ12,,
+BN06,ALL,baseline,,,,cart_dose,1.75,,triệu tế bào/kg,False,,1.75,Hiệu quảSurvival,I13,,
+BN06,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,1.7812959999999998,,cells/µL,False,,1.7812959999999998,CART and B cell follow up,AC12,,
+BN06,ALL,D7,7.0,±1,mốc theo lịch,cart_pb,20.351474000000003,,cells/µL,False,,20.351474000000003,CART and B cell follow up,AD12,,
+BN06,ALL,D10,10.0,±1,mốc theo lịch,cart_pb,839.64441,,cells/µL,False,,839.64441,CART and B cell follow up,AE12,,
+BN06,ALL,D14,14.0,±2,mốc theo lịch,cart_pb,989.40405,,cells/µL,False,,989.40405,CART and B cell follow up,AF12,,
+BN06,ALL,D21,21.0,±2,mốc theo lịch,cart_pb,428.93971000000005,,cells/µL,False,,428.93971000000005,CART and B cell follow up,AG12,,
+BN06,ALL,D30,30.0,±2,mốc theo lịch,cart_pb,77.91756,,cells/µL,False,,77.91756,CART and B cell follow up,AH12,,
+BN06,ALL,D60,60.0,±2,mốc theo lịch,cart_pb,9.177679999999999,,cells/µL,False,,9.177679999999999,CART and B cell follow up,AI12,,
+BN06,ALL,D90,90.0,±14,mốc theo lịch,cart_pb,9.09972,,cells/µL,False,,9.09972,CART and B cell follow up,AJ12,,
+BN06,ALL,D180,180.0,±14,mốc theo lịch,cart_pb,3.79275,,cells/µL,False,,3.79275,CART and B cell follow up,AK12,,
+BN06,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.5104,,%,False,,0.5104,CART and B cell follow up,AM12,,
+BN06,ALL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,16.8194,,%,False,,16.8194,CART and B cell follow up,AN12,,
+BN06,ALL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,69.3921,,%,False,,69.3921,CART and B cell follow up,AO12,,
+BN06,ALL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,70.1705,,%,False,,70.1705,CART and B cell follow up,AP12,,
+BN06,ALL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,28.7879,,%,False,,28.7879,CART and B cell follow up,AQ12,,
+BN06,ALL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,5.6462,,%,False,,5.6462,CART and B cell follow up,AR12,,
+BN06,ALL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,1.0312,,%,False,,1.0312,CART and B cell follow up,AS12,,
+BN06,ALL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,0.7222,,%,False,,0.7222,CART and B cell follow up,AT12,,
+BN06,ALL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,0.1945,,%,False,,0.1945,CART and B cell follow up,AU12,,
+BN06,ALL,baseline,,,,crs_any,1.0,,0/1,False,,1,Clinical Raw data,AB4,,CRS độ >= 1
+BN06,ALL,baseline,,,,crs_duration,3.0,,ngày,False,,3 ngày,Clinical Raw data,AE4,,
+BN06,ALL,baseline,,,,crs_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AB4,,
+BN06,ALL,baseline,,,,crs_onset_day,5.0,,ngày,False,,D5,Clinical Raw data,AD4,,
+BN06,ALL,baseline,,,,death,0.0,,0/1,False,,có,Hiệu quảSurvival,P13,,
+BN06,ALL,baseline,,,,diagnosis,,ALL,,False,,ALL,Patient info,F15,,
+BN06,ALL,baseline,,,,disease_status,,Relapsed,,False,,relap,Hiệu quảSurvival,F13,,
+BN06,ALL,baseline,,,,followup_days,536.0,,ngày,False,,,Hiệu quảSurvival,S13,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN06,ALL,baseline,,,,hospital_stay_post_infusion,23.0,,ngày,False,,,Clinical Raw data,J4:K4,,
+BN06,ALL,baseline,,,,hospital_stay_total,33.0,,ngày,False,,,Clinical Raw data,H4:K4,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN06,ALL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL4,,
+BN06,ALL,baseline,0.0,,baseline (trước truyền),igg,1144.7,,mg/dL,False,,1144.7,Hiệu quảSurvival,AA13,,
+BN06,ALL,follow_up,60.0,,ngày đo thực tế,igg,301.0,,mg/dL,False,,24/1/2024: 301,Hiệu quảSurvival,AB13,,
+BN06,ALL,follow_up,94.0,,ngày đo thực tế,igg,397.0,,mg/dL,False,,27/2/2024: 397,Hiệu quảSurvival,AB13,,
+BN06,ALL,follow_up,124.0,,ngày đo thực tế,igg,203.0,,mg/dL,False,,28/3/2024: 203,Hiệu quảSurvival,AB13,,
+BN06,ALL,follow_up,187.0,,ngày đo thực tế,igg,154.0,,mg/dL,False,,30/5/2024: 154,Hiệu quảSurvival,AB13,,
+BN06,ALL,follow_up,417.0,,ngày đo thực tế,igg,108.0,,mg/dL,True,108.0,15/1/2025: <108,Hiệu quảSurvival,AB13,,dưới ngưỡng phát hiện
+BN06,ALL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD13,,hồi phục khi IgG > 700 mg/dL
+BN06,ALL,il6_peak,,,không rõ ngày,il6,474.0,,pg/mL,False,,474,Clinical Raw data,AI4,,
+BN06,ALL,il6_pre,-1.0,,quy ước D-1,il6,1.5,,pg/mL,True,1.5,< 1.50,Clinical Raw data,AF4,,"dưới ngưỡng phát hiện, lưu giá trị = ngưỡng"
+BN06,ALL,il6_crs_onset,5.0,,ngày khởi phát CRS,il6,19.0,,pg/mL,False,,19,Clinical Raw data,AG4,,
+BN06,ALL,il6_pre_toci,5.25,,khởi phát + giờ dùng Toci,il6,46.0,,pg/mL,False,,46,Clinical Raw data,AH4,,
+BN06,ALL,il6_crs_end,8.0,,khởi phát + thời gian CRS,il6,32.0,,pg/mL,False,,32,Clinical Raw data,AJ4,,
+BN06,ALL,pre,0.0,,mốc theo lịch,mrd,0.0001,,chưa rõ,False,,0.0001,Hiệu quảSurvival,U13,unit_unclear,
+BN06,ALL,M1,30.0,,mốc theo lịch,mrd,0.0024,,chưa rõ,False,,0.0024,Hiệu quảSurvival,V13,unit_unclear,
+BN06,ALL,M3,90.0,,mốc theo lịch,mrd,0.0044,,chưa rõ,False,,0.0044,Hiệu quảSurvival,W13,unit_unclear,
+BN06,ALL,M6,180.0,,mốc theo lịch,mrd,0.0052,,chưa rõ,False,,0.0052,Hiệu quảSurvival,X13,unit_unclear,
+BN06,ALL,baseline,,,,n_prior_lines,1.0,,phác đồ,False,,1,Hiệu quảSurvival,G13,,
+BN06,ALL,baseline,,,,os_days,536.0,,ngày,False,,,Hiệu quảSurvival,S13,,
+BN06,ALL,baseline,,,,os_event,0.0,,0/1,False,,,Hiệu quảSurvival,R13,,
+BN06,ALL,baseline,,,,outcome_group,,Durable CR,,False,,,Hiệu quảSurvival,K13:N13,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN06,ALL,baseline,,,kiểm duyệt tại ngày khóa số liệu,pfs_days,536.0,,ngày,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN06,ALL,baseline,,,,pfs_event,0.0,,0/1,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN06,ALL,D30,30.0,±2,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,J13,,
+BN06,ALL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K13,,
+BN06,ALL,D180,180.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,L13,,
+BN06,ALL,baseline,,,,sex,,Female,,False,,Female,Patient info,I15,,
+BN06,ALL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR4,,
+BN06,ALL,baseline,,,,temp_max,38.9,,°C,False,,38.9,Clinical Raw data,AK4,,nhiệt độ cao nhất trong đợt CRS
+BN06,ALL,baseline,,,,toci_hours_after_crs,6.0,,giờ,False,,6,Clinical Raw data,AO4,,
+BN06,ALL,baseline,,,,tocilizumab,1.0,,0/1,False,,Có,Clinical Raw data,AM4,,
+BN06,ALL,baseline,,,,tocilizumab_dose,3.0,,chưa rõ,False,,3,Clinical Raw data,AN4,unit_unclear,file không ghi đơn vị (có thể là số liều)
+BN06,ALL,baseline,,,,tumor_size_pre,,NA,,False,,NA,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN07,ALL,baseline,,,,age,16.0,,năm,False,,16,Patient info,H16,,
+BN07,ALL,apheresis,,,không rõ ngày,bcell_bm,1870.0,,cells/µL,False,,1870000,CART and B cell follow up,AW13,,đổi cells/mL -> cells/µL
+BN07,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm,0.15,,cells/µL,False,,150,CART and B cell follow up,AX13,,đổi cells/mL -> cells/µL
+BN07,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm,5.42,,cells/µL,False,,5420,CART and B cell follow up,AY13,,đổi cells/mL -> cells/µL
+BN07,ALL,apheresis,,,không rõ ngày,bcell_bm_pct,21.22,,%,False,,21.22,CART and B cell follow up,BA13,,
+BN07,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm_pct,0.01,,%,False,,0.01,CART and B cell follow up,BB13,,
+BN07,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.05,,%,False,,0.05,CART and B cell follow up,BC13,,
+BN07,ALL,apheresis,,,không rõ ngày,bcell_pb,778.0,,cells/µL,False,,778000,CART and B cell follow up,E13,,đổi cells/mL -> cells/µL
+BN07,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,13.5,,cells/µL,False,,13500,CART and B cell follow up,F13,,đổi cells/mL -> cells/µL
+BN07,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,3.46,,cells/µL,False,,3460,CART and B cell follow up,G13,,đổi cells/mL -> cells/µL
+BN07,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,H13,,đổi cells/mL -> cells/µL
+BN07,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,I13,zero_reported,đổi cells/mL -> cells/µL
+BN07,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,J13,zero_reported,đổi cells/mL -> cells/µL
+BN07,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,K13,,đổi cells/mL -> cells/µL
+BN07,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.2,,cells/µL,False,,200,CART and B cell follow up,L13,,đổi cells/mL -> cells/µL
+BN07,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb,1.31,,cells/µL,False,,1310,CART and B cell follow up,M13,,đổi cells/mL -> cells/µL
+BN07,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb,4.26,,cells/µL,False,,4260,CART and B cell follow up,N13,,đổi cells/mL -> cells/µL
+BN07,ALL,apheresis,,,không rõ ngày,bcell_pb_pct,14.3,,%,False,,14.3,CART and B cell follow up,Q13,,
+BN07,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,1.88,,%,False,,1.88,CART and B cell follow up,R13,,
+BN07,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.71,,%,False,,0.71,CART and B cell follow up,S13,,
+BN07,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,T13,,
+BN07,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,U13,zero_reported,
+BN07,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,V13,zero_reported,
+BN07,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.04,,%,False,,0.04,CART and B cell follow up,W13,,
+BN07,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,X13,,
+BN07,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.05,,%,False,,0.05,CART and B cell follow up,Y13,,
+BN07,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.07,,%,False,,0.07,CART and B cell follow up,Z13,,
+BN07,ALL,pre,0.0,,mốc theo lịch,blast_bm,4.0,,%,False,,0.04,Clinical Raw data,W5,,đổi tỷ lệ -> %
+BN07,ALL,M1,30.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,X5,,đổi tỷ lệ -> %
+BN07,ALL,D30,30.0,±2,mốc theo lịch,cart_bm,54.35944,,cells/µL,False,,54.35944,CART and B cell follow up,BE13,,
+BN07,ALL,D90,90.0,±14,mốc theo lịch,cart_bm,29.33131,,cells/µL,False,,29.33131,CART and B cell follow up,BF13,,
+BN07,ALL,D30,30.0,±2,mốc theo lịch,cart_bm_pct,3.3146,,%,False,,3.3146,CART and B cell follow up,BH13,,
+BN07,ALL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,2.8477,,%,False,,2.8477,CART and B cell follow up,BI13,,
+BN07,ALL,baseline,,,,cart_dose,1.33,,triệu tế bào/kg,False,,1.33,Hiệu quảSurvival,I14,,
+BN07,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,0.16080060000000002,,cells/µL,False,,0.16080060000000002,CART and B cell follow up,AC13,,
+BN07,ALL,D7,7.0,±1,mốc theo lịch,cart_pb,1078.93135,,cells/µL,False,,1078.93135,CART and B cell follow up,AD13,,
+BN07,ALL,D10,10.0,±1,mốc theo lịch,cart_pb,1125.9362399999998,,cells/µL,False,,1125.9362399999998,CART and B cell follow up,AE13,,
+BN07,ALL,D14,14.0,±2,mốc theo lịch,cart_pb,243.25629,,cells/µL,False,,243.25629,CART and B cell follow up,AF13,,
+BN07,ALL,D21,21.0,±2,mốc theo lịch,cart_pb,133.470188,,cells/µL,False,,133.470188,CART and B cell follow up,AG13,,
+BN07,ALL,D30,30.0,±2,mốc theo lịch,cart_pb,26.199745,,cells/µL,False,,26.199745,CART and B cell follow up,AH13,,
+BN07,ALL,D60,60.0,±2,mốc theo lịch,cart_pb,27.971580000000003,,cells/µL,False,,27.971580000000003,CART and B cell follow up,AI13,,
+BN07,ALL,D90,90.0,±14,mốc theo lịch,cart_pb,10.579182,,cells/µL,False,,10.579182,CART and B cell follow up,AJ13,,
+BN07,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.5682,,%,False,,0.5682,CART and B cell follow up,AM13,,
+BN07,ALL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,72.4115,,%,False,,72.4115,CART and B cell follow up,AN13,,
+BN07,ALL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,85.2982,,%,False,,85.2982,CART and B cell follow up,AO13,,
+BN07,ALL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,76.737,,%,False,,76.737,CART and B cell follow up,AP13,,
+BN07,ALL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,24.4004,,%,False,,24.4004,CART and B cell follow up,AQ13,,
+BN07,ALL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,3.6643,,%,False,,3.6643,CART and B cell follow up,AR13,,
+BN07,ALL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,5.1324,,%,False,,5.1324,CART and B cell follow up,AS13,,
+BN07,ALL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,1.3191,,%,False,,1.3191,CART and B cell follow up,AT13,,
+BN07,ALL,baseline,,,,crs_any,1.0,,0/1,False,,1,Clinical Raw data,AB5,,CRS độ >= 1
+BN07,ALL,baseline,,,,crs_duration,6.0,,ngày,False,,6 ngày,Clinical Raw data,AE5,,
+BN07,ALL,baseline,,,,crs_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AB5,,
+BN07,ALL,baseline,,,,crs_onset_day,0.0,,ngày,False,,D0,Clinical Raw data,AD5,,
+BN07,ALL,baseline,,,,death,1.0,,0/1,False,,2024-04-11,Hiệu quảSurvival,R14,,
+BN07,ALL,baseline,,,,death_cause,,Bệnh tiến triển,,False,,tử vong (11-Apr-2024 bệnh tiến triển),Hiệu quảSurvival,M14,,
+BN07,ALL,baseline,,,,death_day,106.0,,ngày,False,,2024-04-11,Hiệu quảSurvival,R14,,
+BN07,ALL,baseline,,,,diagnosis,,ALL,,False,,ALL,Patient info,F16,,
+BN07,ALL,baseline,,,,disease_status,,Relapsed/Refractory,,False,,relap/ refac,Hiệu quảSurvival,F14,,
+BN07,ALL,baseline,,,,followup_days,106.0,,ngày,False,,,Hiệu quảSurvival,S14,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN07,ALL,baseline,,,,hospital_stay_post_infusion,30.0,,ngày,False,,,Clinical Raw data,J5:K5,,
+BN07,ALL,baseline,,,,hospital_stay_total,74.0,,ngày,False,,,Clinical Raw data,H5:K5,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN07,ALL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL5,,
+BN07,ALL,baseline,0.0,,baseline (trước truyền),igg,1118.1,,mg/dL,False,,1118.1,Hiệu quảSurvival,AA14,,
+BN07,ALL,follow_up,29.0,,ngày đo thực tế,igg,647.0,,mg/dL,False,,25/1/2024: 647,Hiệu quảSurvival,AB14,,
+BN07,ALL,follow_up,61.0,,ngày đo thực tế,igg,493.0,,mg/dL,False,,26/2/204: 493,Hiệu quảSurvival,AB14,,"năm gõ 3 chữ số, sửa thành 2024"
+BN07,ALL,follow_up,83.0,,ngày đo thực tế,igg,378.0,,mg/dL,False,,19/3/2024: 378,Hiệu quảSurvival,AB14,,
+BN07,ALL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD14,,hồi phục khi IgG > 700 mg/dL
+BN07,ALL,il6_peak,,,không rõ ngày,il6,6155.0,,pg/mL,False,,6155,Clinical Raw data,AI5,,
+BN07,ALL,il6_pre,-1.0,,quy ước D-1,il6,3.0,,pg/mL,False,,3,Clinical Raw data,AF5,,
+BN07,ALL,il6_crs_onset,0.0,,ngày khởi phát CRS,il6,18.0,,pg/mL,False,,18,Clinical Raw data,AG5,,
+BN07,ALL,il6_pre_toci,0.25,,khởi phát + giờ dùng Toci,il6,48.0,,pg/mL,False,,48,Clinical Raw data,AH5,,
+BN07,ALL,il6_crs_end,6.0,,khởi phát + thời gian CRS,il6,44.0,,pg/mL,False,,44,Clinical Raw data,AJ5,,
+BN07,ALL,pre,0.0,,mốc theo lịch,mrd,0.098,,chưa rõ,False,,0.098,Hiệu quảSurvival,U14,unit_unclear,
+BN07,ALL,M1,30.0,,mốc theo lịch,mrd,0.0005,,chưa rõ,False,,0.0005,Hiệu quảSurvival,V14,unit_unclear,
+BN07,ALL,baseline,,,,n_prior_lines,3.0,,phác đồ,False,,3,Hiệu quảSurvival,G14,,
+BN07,ALL,baseline,,,,os_days,106.0,,ngày,False,,,Hiệu quảSurvival,S14,,
+BN07,ALL,baseline,,,,os_event,1.0,,0/1,False,,,Hiệu quảSurvival,R14,,
+BN07,ALL,baseline,,,,outcome_group,,Relapse,,False,,,Hiệu quảSurvival,K14:N14,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN07,ALL,baseline,,,ngày tái phát,pfs_days,83.0,,ngày,False,,,Hiệu quảSurvival,,,ngày tái phát
+BN07,ALL,baseline,,,,pfs_event,1.0,,0/1,False,,,Hiệu quảSurvival,,,ngày tái phát
+BN07,ALL,baseline,,,,relapse_day,83.0,,ngày,False,,2024-03-19,Hiệu quảSurvival,N14,,
+BN07,ALL,D30,30.0,±2,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,J14,,
+BN07,ALL,D90,90.0,±14,mốc theo lịch,response,,Relapse,,False,,tái phát,Hiệu quảSurvival,K14,,
+BN07,ALL,D180,180.0,±14,mốc theo lịch,response,,Death,,False,,tử vong (11-Apr-2024 bệnh tiến triển),Hiệu quảSurvival,L14,,
+BN07,ALL,baseline,,,,sex,,Male,,False,,Male,Patient info,I16,,
+BN07,ALL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR5,,
+BN07,ALL,baseline,,,,temp_max,40.0,,°C,False,,40,Clinical Raw data,AK5,,nhiệt độ cao nhất trong đợt CRS
+BN07,ALL,baseline,,,,toci_hours_after_crs,6.0,,giờ,False,,6,Clinical Raw data,AO5,,
+BN07,ALL,baseline,,,,tocilizumab,1.0,,0/1,False,,Có,Clinical Raw data,AM5,,
+BN07,ALL,baseline,,,,tocilizumab_dose,14.0,,chưa rõ,False,,14,Clinical Raw data,AN5,unit_unclear,file không ghi đơn vị (có thể là số liều)
+BN07,ALL,baseline,,,,tumor_size_pre,,NA,,False,,NA,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN08,NHL,baseline,,,,age,55.0,,năm,False,,55,Patient info,H6,,
+BN08,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm,4.82,,cells/µL,False,,4820,CART and B cell follow up,AY14,,đổi cells/mL -> cells/µL
+BN08,NHL,D180,180.0,±14,mốc theo lịch,bcell_bm,2.21,,cells/µL,False,,2210,CART and B cell follow up,AZ14,,đổi cells/mL -> cells/µL
+BN08,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.04,,%,False,,0.04,CART and B cell follow up,BC14,,
+BN08,NHL,D180,180.0,±14,mốc theo lịch,bcell_bm_pct,0.02,,%,False,,0.02,CART and B cell follow up,BD14,,
+BN08,NHL,apheresis,,,không rõ ngày,bcell_pb,1.61,,cells/µL,False,,1610,CART and B cell follow up,E14,,đổi cells/mL -> cells/µL
+BN08,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,0.15,,cells/µL,False,,150,CART and B cell follow up,F14,,đổi cells/mL -> cells/µL
+BN08,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,G14,,đổi cells/mL -> cells/µL
+BN08,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb,1.3,,cells/µL,False,,1300,CART and B cell follow up,H14,,đổi cells/mL -> cells/µL
+BN08,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.2,,cells/µL,False,,200,CART and B cell follow up,I14,,đổi cells/mL -> cells/µL
+BN08,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.251,,cells/µL,False,,251,CART and B cell follow up,J14,,đổi cells/mL -> cells/µL
+BN08,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.114,,cells/µL,False,,114,CART and B cell follow up,K14,,đổi cells/mL -> cells/µL
+BN08,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.7020000000000001,,cells/µL,False,,702,CART and B cell follow up,L14,,đổi cells/mL -> cells/µL
+BN08,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.35100000000000003,,cells/µL,False,,351,CART and B cell follow up,M14,,đổi cells/mL -> cells/µL
+BN08,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.402,,cells/µL,False,,402,CART and B cell follow up,N14,,đổi cells/mL -> cells/µL
+BN08,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb,0.201,,cells/µL,False,,201,CART and B cell follow up,O14,,đổi cells/mL -> cells/µL
+BN08,NHL,apheresis,,,không rõ ngày,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,Q14,,
+BN08,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,R14,,
+BN08,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,S14,,
+BN08,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.08,,%,False,,0.08,CART and B cell follow up,T14,,
+BN08,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,U14,,
+BN08,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,V14,,
+BN08,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,W14,zero_reported,
+BN08,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,X14,,
+BN08,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,Y14,,
+BN08,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,Z14,,
+BN08,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,AA14,,
+BN08,NHL,D90,90.0,±14,mốc theo lịch,cart_bm,16.8504,,cells/µL,False,,16.8504,CART and B cell follow up,BF14,,
+BN08,NHL,D180,180.0,±14,mốc theo lịch,cart_bm,7.28503,,cells/µL,False,,7.28503,CART and B cell follow up,BG14,,
+BN08,NHL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,0.952,,%,False,,0.952,CART and B cell follow up,BI14,,
+BN08,NHL,D180,180.0,±14,mốc theo lịch,cart_bm_pct,0.4211,,%,False,,0.4211,CART and B cell follow up,BJ14,,
+BN08,NHL,baseline,,,,cart_dose,0.83,,triệu tế bào/kg,False,,0.83,Hiệu quảSurvival,I4,,
+BN08,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,0.38423100000000004,,cells/µL,False,,0.38423100000000004,CART and B cell follow up,AC14,,
+BN08,NHL,D7,7.0,±1,mốc theo lịch,cart_pb,74.81421,,cells/µL,False,,74.81421,CART and B cell follow up,AD14,,
+BN08,NHL,D10,10.0,±1,mốc theo lịch,cart_pb,225.43644,,cells/µL,False,,225.43644,CART and B cell follow up,AE14,,
+BN08,NHL,D14,14.0,±2,mốc theo lịch,cart_pb,260.221248,,cells/µL,False,,260.221248,CART and B cell follow up,AF14,,
+BN08,NHL,D21,21.0,±2,mốc theo lịch,cart_pb,192.54724,,cells/µL,False,,192.54724,CART and B cell follow up,AG14,,
+BN08,NHL,D30,30.0,±2,mốc theo lịch,cart_pb,98.85212,,cells/µL,False,,98.85212,CART and B cell follow up,AH14,,
+BN08,NHL,D60,60.0,±2,mốc theo lịch,cart_pb,8.35742,,cells/µL,False,,8.35742,CART and B cell follow up,AI14,,
+BN08,NHL,D90,90.0,±14,mốc theo lịch,cart_pb,7.52787,,cells/µL,False,,7.52787,CART and B cell follow up,AJ14,,
+BN08,NHL,D180,180.0,±14,mốc theo lịch,cart_pb,4.35232,,cells/µL,False,,4.35232,CART and B cell follow up,AK14,,
+BN08,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.1821,,%,False,,0.1821,CART and B cell follow up,AM14,,
+BN08,NHL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,13.1253,,%,False,,13.1253,CART and B cell follow up,AN14,,
+BN08,NHL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,31.9768,,%,False,,31.9768,CART and B cell follow up,AO14,,
+BN08,NHL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,34.4208,,%,False,,34.4208,CART and B cell follow up,AP14,,
+BN08,NHL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,16.5989,,%,False,,16.5989,CART and B cell follow up,AQ14,,
+BN08,NHL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,3.6748,,%,False,,3.6748,CART and B cell follow up,AR14,,
+BN08,NHL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,0.4057,,%,False,,0.4057,CART and B cell follow up,AS14,,
+BN08,NHL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,0.8535,,%,False,,0.8535,CART and B cell follow up,AT14,,
+BN08,NHL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,0.469,,%,False,,0.469,CART and B cell follow up,AU14,,
+BN08,NHL,baseline,,,,crs_any,1.0,,0/1,False,,1,Clinical Raw data,AB11,,CRS độ >= 1
+BN08,NHL,baseline,,,,crs_duration,3.0,,ngày,False,,3 ngày,Clinical Raw data,AE11,,
+BN08,NHL,baseline,,,,crs_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AB11,,
+BN08,NHL,baseline,,,,crs_onset_day,5.0,,ngày,False,,D5,Clinical Raw data,AD11,,
+BN08,NHL,baseline,,,,death,0.0,,0/1,False,,có,Hiệu quảSurvival,P4,,
+BN08,NHL,baseline,,,,diagnosis,,NHL,,False,,NHL,Patient info,F6,,
+BN08,NHL,baseline,,,,disease_status,,Relapsed,,False,,relap,Hiệu quảSurvival,F4,,
+BN08,NHL,baseline,,,,followup_days,488.0,,ngày,False,,,Hiệu quảSurvival,S4,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN08,NHL,baseline,,,,hospital_stay_post_infusion,24.0,,ngày,False,,,Clinical Raw data,J11:K11,,
+BN08,NHL,baseline,,,,hospital_stay_total,34.0,,ngày,False,,,Clinical Raw data,H11:K11,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN08,NHL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL11,,
+BN08,NHL,baseline,0.0,,baseline (trước truyền),igg,944.4,,mg/dL,False,,944.4,Hiệu quảSurvival,AA4,,
+BN08,NHL,follow_up,35.0,,ngày đo thực tế,igg,618.0,,mg/dL,False,,16/2/2024: 618,Hiệu quảSurvival,AB4,,
+BN08,NHL,follow_up,60.0,,ngày đo thực tế,igg,598.0,,mg/dL,False,,12/3/2024: 598,Hiệu quảSurvival,AB4,,
+BN08,NHL,follow_up,91.0,,ngày đo thực tế,igg,512.0,,mg/dL,False,,12/4/2024: 512,Hiệu quảSurvival,AB4,,
+BN08,NHL,follow_up,221.0,,ngày đo thực tế,igg,314.0,,mg/dL,False,,20/8/2024: 314,Hiệu quảSurvival,AB4,,
+BN08,NHL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD4,,hồi phục khi IgG > 700 mg/dL
+BN08,NHL,il6_peak,,,không rõ ngày,il6,937.0,,pg/mL,False,,937,Clinical Raw data,AI11,,
+BN08,NHL,il6_pre,-1.0,,quy ước D-1,il6,3.0,,pg/mL,False,,3,Clinical Raw data,AF11,,
+BN08,NHL,il6_crs_onset,5.0,,ngày khởi phát CRS,il6,17.0,,pg/mL,False,,17,Clinical Raw data,AG11,,
+BN08,NHL,il6_pre_toci,6.5,,khởi phát + giờ dùng Toci,il6,66.0,,pg/mL,False,,66,Clinical Raw data,AH11,,
+BN08,NHL,il6_crs_end,8.0,,khởi phát + thời gian CRS,il6,188.0,,pg/mL,False,,188,Clinical Raw data,AJ11,,
+BN08,NHL,baseline,,,,n_prior_lines,4.0,,phác đồ,False,,4,Hiệu quảSurvival,G4,,
+BN08,NHL,baseline,,,,os_days,488.0,,ngày,False,,,Hiệu quảSurvival,S4,,
+BN08,NHL,baseline,,,,os_event,0.0,,0/1,False,,,Hiệu quảSurvival,R4,,
+BN08,NHL,baseline,,,,outcome_group,,Durable CR,,False,,,Hiệu quảSurvival,K4:N4,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN08,NHL,baseline,,,kiểm duyệt tại ngày khóa số liệu,pfs_days,488.0,,ngày,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN08,NHL,baseline,,,,pfs_event,0.0,,0/1,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN08,NHL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K4,,
+BN08,NHL,D180,180.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,L4,,
+BN08,NHL,baseline,,,,sex,,Male,,False,,Male,Patient info,I6,,
+BN08,NHL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR11,,
+BN08,NHL,baseline,,,,temp_max,38.9,,°C,False,,38.9,Clinical Raw data,AK11,,nhiệt độ cao nhất trong đợt CRS
+BN08,NHL,baseline,,,,toci_hours_after_crs,36.0,,giờ,False,,36,Clinical Raw data,AO11,,
+BN08,NHL,baseline,,,,tocilizumab,1.0,,0/1,False,,Có,Clinical Raw data,AM11,,
+BN08,NHL,baseline,,,,tocilizumab_dose,3.0,,chưa rõ,False,,3,Clinical Raw data,AN11,unit_unclear,file không ghi đơn vị (có thể là số liều)
+BN08,NHL,baseline,,,,tumor_size_pre,,Nil,,False,,Nil,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN09,ALL,baseline,,,,age,24.0,,năm,False,,24,Patient info,H17,,
+BN09,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm,9.42,,cells/µL,False,,9420,CART and B cell follow up,AX15,,đổi cells/mL -> cells/µL
+BN09,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm,0.2,,cells/µL,False,,200,CART and B cell follow up,AY15,,đổi cells/mL -> cells/µL
+BN09,ALL,D180,180.0,±14,mốc theo lịch,bcell_bm,1.0,,cells/µL,False,,1000,CART and B cell follow up,AZ15,,đổi cells/mL -> cells/µL
+BN09,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm_pct,0.08,,%,False,,0.08,CART and B cell follow up,BB15,,
+BN09,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.0,,%,False,,0,CART and B cell follow up,BC15,zero_reported,
+BN09,ALL,D180,180.0,±14,mốc theo lịch,bcell_bm_pct,0.01,,%,False,,0.01,CART and B cell follow up,BD15,,
+BN09,ALL,apheresis,,,không rõ ngày,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,E15,,đổi cells/mL -> cells/µL
+BN09,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,F15,,đổi cells/mL -> cells/µL
+BN09,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,G15,,đổi cells/mL -> cells/µL
+BN09,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.2,,cells/µL,False,,200,CART and B cell follow up,H15,,đổi cells/mL -> cells/µL
+BN09,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.502,,cells/µL,False,,502,CART and B cell follow up,I15,,đổi cells/mL -> cells/µL
+BN09,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.7030000000000001,,cells/µL,False,,703,CART and B cell follow up,J15,,đổi cells/mL -> cells/µL
+BN09,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.251,,cells/µL,False,,251,CART and B cell follow up,K15,,đổi cells/mL -> cells/µL
+BN09,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,L15,,đổi cells/mL -> cells/µL
+BN09,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.551,,cells/µL,False,,551,CART and B cell follow up,M15,,đổi cells/mL -> cells/µL
+BN09,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.401,,cells/µL,False,,401,CART and B cell follow up,N15,,đổi cells/mL -> cells/µL
+BN09,ALL,D180,180.0,±14,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,O15,zero_reported,đổi cells/mL -> cells/µL
+BN09,ALL,apheresis,,,không rõ ngày,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,Q15,,
+BN09,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,R15,,
+BN09,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,S15,,
+BN09,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,T15,,
+BN09,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,U15,,
+BN09,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,V15,,
+BN09,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,W15,,
+BN09,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,X15,zero_reported,
+BN09,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,Y15,,
+BN09,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,Z15,,
+BN09,ALL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,AA15,zero_reported,
+BN09,ALL,pre,0.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,W6,,đổi tỷ lệ -> %
+BN09,ALL,M1,30.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,X6,,đổi tỷ lệ -> %
+BN09,ALL,M3,90.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,Y6,,đổi tỷ lệ -> %
+BN09,ALL,M6,180.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,Z6,,đổi tỷ lệ -> %
+BN09,ALL,D30,30.0,±2,mốc theo lịch,cart_bm,647.69638,,cells/µL,False,,647.69638,CART and B cell follow up,BE15,,
+BN09,ALL,D90,90.0,±14,mốc theo lịch,cart_bm,33.880559999999996,,cells/µL,False,,33.880559999999996,CART and B cell follow up,BF15,,
+BN09,ALL,D180,180.0,±14,mốc theo lịch,cart_bm,12.393534,,cells/µL,False,,12.393534,CART and B cell follow up,BG15,,
+BN09,ALL,D30,30.0,±2,mốc theo lịch,cart_bm_pct,42.8938,,%,False,,42.8938,CART and B cell follow up,BH15,,
+BN09,ALL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,5.762,,%,False,,5.762,CART and B cell follow up,BI15,,
+BN09,ALL,D180,180.0,±14,mốc theo lịch,cart_bm_pct,1.4914,,%,False,,1.4914,CART and B cell follow up,BJ15,,
+BN09,ALL,baseline,,,,cart_dose,2.09,,triệu tế bào/kg,False,,2.09,Hiệu quảSurvival,I15,,
+BN09,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,2.12,,cells/µL,False,,2.12,CART and B cell follow up,AC15,,
+BN09,ALL,D7,7.0,±1,mốc theo lịch,cart_pb,77.64,,cells/µL,False,,77.64,CART and B cell follow up,AD15,,
+BN09,ALL,D10,10.0,±1,mốc theo lịch,cart_pb,248.6947,,cells/µL,False,,248.6947,CART and B cell follow up,AE15,,
+BN09,ALL,D14,14.0,±2,mốc theo lịch,cart_pb,1680.634,,cells/µL,False,,1680.634,CART and B cell follow up,AF15,,
+BN09,ALL,D21,21.0,±2,mốc theo lịch,cart_pb,1184.9943999999998,,cells/µL,False,,1184.9943999999998,CART and B cell follow up,AG15,,
+BN09,ALL,D30,30.0,±2,mốc theo lịch,cart_pb,644.1410400000001,,cells/µL,False,,644.1410400000001,CART and B cell follow up,AH15,,
+BN09,ALL,D60,60.0,±2,mốc theo lịch,cart_pb,74.829126,,cells/µL,False,,74.829126,CART and B cell follow up,AI15,,
+BN09,ALL,D90,90.0,±14,mốc theo lịch,cart_pb,29.40288,,cells/µL,False,,29.40288,CART and B cell follow up,AJ15,,
+BN09,ALL,D180,180.0,±14,mốc theo lịch,cart_pb,11.118948,,cells/µL,False,,11.118948,CART and B cell follow up,AK15,,
+BN09,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.77,,%,False,,0.77,CART and B cell follow up,AM15,,
+BN09,ALL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,25.46,,%,False,,25.46,CART and B cell follow up,AN15,,
+BN09,ALL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,58.5164,,%,False,,58.5164,CART and B cell follow up,AO15,,
+BN09,ALL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,84.0317,,%,False,,84.0317,CART and B cell follow up,AP15,,
+BN09,ALL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,81.164,,%,False,,81.164,CART and B cell follow up,AQ15,,
+BN09,ALL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,55.5294,,%,False,,55.5294,CART and B cell follow up,AR15,,
+BN09,ALL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,9.1,,%,False,,9.1,CART and B cell follow up,AS15,,
+BN09,ALL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,5.6544,,%,False,,5.6544,CART and B cell follow up,AT15,,
+BN09,ALL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,1.5486,,%,False,,1.5486,CART and B cell follow up,AU15,,
+BN09,ALL,baseline,,,,crs_any,0.0,,0/1,False,,0,Clinical Raw data,AB6,,CRS độ >= 1
+BN09,ALL,baseline,,,,crs_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AB6,,
+BN09,ALL,baseline,,,,death,0.0,,0/1,False,,có,Hiệu quảSurvival,P15,,
+BN09,ALL,baseline,,,,diagnosis,,ALL,,False,,ALL,Patient info,F17,,
+BN09,ALL,baseline,,,,disease_status,,Relapsed,,False,,relap,Hiệu quảSurvival,F15,,
+BN09,ALL,baseline,,,,followup_days,434.0,,ngày,False,,,Hiệu quảSurvival,S15,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN09,ALL,baseline,,,,hospital_stay_post_infusion,21.0,,ngày,False,,,Clinical Raw data,J6:K6,,
+BN09,ALL,baseline,,,,hospital_stay_total,35.0,,ngày,False,,,Clinical Raw data,H6:K6,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN09,ALL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL6,,
+BN09,ALL,baseline,0.0,,baseline (trước truyền),igg,1034.5,,mg/dL,False,,1034.5,Hiệu quảSurvival,AA15,,
+BN09,ALL,follow_up,29.0,,ngày đo thực tế,igg,833.0,,mg/dL,False,,4/4/2024: 833,Hiệu quảSurvival,AB15,,
+BN09,ALL,follow_up,61.0,,ngày đo thực tế,igg,724.0,,mg/dL,False,,6/5/2024: 724,Hiệu quảSurvival,AB15,,
+BN09,ALL,follow_up,92.0,,ngày đo thực tế,igg,674.0,,mg/dL,False,,6/6/2024: 674,Hiệu quảSurvival,AB15,,
+BN09,ALL,follow_up,194.0,,ngày đo thực tế,igg,544.0,,mg/dL,False,,16/9/2024: 544,Hiệu quảSurvival,AB15,,
+BN09,ALL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD15,,hồi phục khi IgG > 700 mg/dL
+BN09,ALL,il6_peak,,,không rõ ngày,il6,11.0,,pg/mL,False,,11,Clinical Raw data,AI6,,
+BN09,ALL,il6_pre,-1.0,,quy ước D-1,il6,4.0,,pg/mL,False,,4,Clinical Raw data,AF6,,
+BN09,ALL,pre,0.0,,mốc theo lịch,mrd,0.025,,chưa rõ,False,,0.025,Hiệu quảSurvival,U15,unit_unclear,
+BN09,ALL,M1,30.0,,mốc theo lịch,mrd,0.0003,,chưa rõ,False,,0.0003,Hiệu quảSurvival,V15,unit_unclear,
+BN09,ALL,M3,90.0,,mốc theo lịch,mrd,0.0003,,chưa rõ,False,,0.0003,Hiệu quảSurvival,W15,unit_unclear,
+BN09,ALL,M6,180.0,,mốc theo lịch,mrd,0.0002,,chưa rõ,False,,0.0002,Hiệu quảSurvival,X15,unit_unclear,
+BN09,ALL,baseline,,,,n_prior_lines,2.0,,phác đồ,False,,2,Hiệu quảSurvival,G15,,
+BN09,ALL,baseline,,,,os_days,434.0,,ngày,False,,,Hiệu quảSurvival,S15,,
+BN09,ALL,baseline,,,,os_event,0.0,,0/1,False,,,Hiệu quảSurvival,R15,,
+BN09,ALL,baseline,,,,outcome_group,,Durable CR,,False,,,Hiệu quảSurvival,K15:N15,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN09,ALL,baseline,,,kiểm duyệt tại ngày khóa số liệu,pfs_days,434.0,,ngày,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN09,ALL,baseline,,,,pfs_event,0.0,,0/1,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN09,ALL,D30,30.0,±2,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,J15,,
+BN09,ALL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K15,,
+BN09,ALL,D180,180.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,L15,,
+BN09,ALL,baseline,,,,sex,,Female,,False,,Female,Patient info,I17,,
+BN09,ALL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR6,,
+BN09,ALL,baseline,,,,tocilizumab,0.0,,0/1,False,,không,Clinical Raw data,AM6,,
+BN09,ALL,baseline,,,,tumor_size_pre,,NA,,False,,NA,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN10,ALL,baseline,,,,age,11.0,,năm,False,,11,Patient info,H18,,
+BN10,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm,17.5,,cells/µL,False,,17500,CART and B cell follow up,AX16,,đổi cells/mL -> cells/µL
+BN10,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm,1940.0,,cells/µL,False,,1940000,CART and B cell follow up,AY16,,đổi cells/mL -> cells/µL
+BN10,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm_pct,0.34,,%,False,,0.34,CART and B cell follow up,BB16,,
+BN10,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,12.84,,%,False,,12.84,CART and B cell follow up,BC16,,
+BN10,ALL,apheresis,,,không rõ ngày,bcell_pb,44.300000000000004,,cells/µL,False,,44300,CART and B cell follow up,E16,,đổi cells/mL -> cells/µL
+BN10,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,8.370000000000001,,cells/µL,False,,8370,CART and B cell follow up,F16,,đổi cells/mL -> cells/µL
+BN10,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,10.9,,cells/µL,False,,10900,CART and B cell follow up,G16,,đổi cells/mL -> cells/µL
+BN10,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.603,,cells/µL,False,,603,CART and B cell follow up,H16,,đổi cells/mL -> cells/µL
+BN10,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,I16,,đổi cells/mL -> cells/µL
+BN10,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.201,,cells/µL,False,,201,CART and B cell follow up,J16,,đổi cells/mL -> cells/µL
+BN10,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,K16,,đổi cells/mL -> cells/µL
+BN10,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.904,,cells/µL,False,,904,CART and B cell follow up,L16,,đổi cells/mL -> cells/µL
+BN10,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb,62.1,,cells/µL,False,,62100,CART and B cell follow up,M16,,đổi cells/mL -> cells/µL
+BN10,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb,422.0,,cells/µL,False,,422000,CART and B cell follow up,N16,,đổi cells/mL -> cells/µL
+BN10,ALL,D180,180.0,±14,mốc theo lịch,bcell_pb,391.0,,cells/µL,False,,391000,CART and B cell follow up,O16,,đổi cells/mL -> cells/µL
+BN10,ALL,apheresis,,,không rõ ngày,bcell_pb_pct,0.71,,%,False,,0.71,CART and B cell follow up,Q16,,
+BN10,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.32,,%,False,,0.32,CART and B cell follow up,R16,,
+BN10,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.28,,%,False,,0.28,CART and B cell follow up,S16,,
+BN10,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,T16,,
+BN10,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,U16,,
+BN10,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,V16,,
+BN10,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,W16,zero_reported,
+BN10,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,X16,,
+BN10,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,2.48,,%,False,,2.48,CART and B cell follow up,Y16,,
+BN10,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,7.77,,%,False,,7.77,CART and B cell follow up,Z16,,
+BN10,ALL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,7.22,,%,False,,7.22,CART and B cell follow up,AA16,,
+BN10,ALL,pre,0.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,W7,,đổi tỷ lệ -> %
+BN10,ALL,M1,30.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,X7,,đổi tỷ lệ -> %
+BN10,ALL,M3,90.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,Y7,,đổi tỷ lệ -> %
+BN10,ALL,M6,180.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,Z7,,đổi tỷ lệ -> %
+BN10,ALL,D30,30.0,±2,mốc theo lịch,cart_bm,6.5942240000000005,,cells/µL,False,,6.5942240000000005,CART and B cell follow up,BE16,,
+BN10,ALL,D90,90.0,±14,mốc theo lịch,cart_bm,2.097,,cells/µL,False,,2.097,CART and B cell follow up,BF16,,
+BN10,ALL,D30,30.0,±2,mốc theo lịch,cart_bm_pct,0.9058,,%,False,,0.9058,CART and B cell follow up,BH16,,
+BN10,ALL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,0.2097,,%,False,,0.2097,CART and B cell follow up,BI16,,
+BN10,ALL,baseline,,,,cart_dose,1.61,,triệu tế bào/kg,False,,1.61,Hiệu quảSurvival,I16,,
+BN10,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,0.5025599999999999,,cells/µL,False,,0.5025599999999999,CART and B cell follow up,AC16,,
+BN10,ALL,D7,7.0,±1,mốc theo lịch,cart_pb,12.152882,,cells/µL,False,,12.152882,CART and B cell follow up,AD16,,
+BN10,ALL,D10,10.0,±1,mốc theo lịch,cart_pb,54.015423,,cells/µL,False,,54.015423,CART and B cell follow up,AE16,,
+BN10,ALL,D14,14.0,±2,mốc theo lịch,cart_pb,15.41782,,cells/µL,False,,15.41782,CART and B cell follow up,AF16,,
+BN10,ALL,D21,21.0,±2,mốc theo lịch,cart_pb,3.2514879999999997,,cells/µL,False,,3.2514879999999997,CART and B cell follow up,AG16,,
+BN10,ALL,D30,30.0,±2,mốc theo lịch,cart_pb,1.526635,,cells/µL,False,,1.526635,CART and B cell follow up,AH16,,
+BN10,ALL,D60,60.0,±2,mốc theo lịch,cart_pb,0.6203849999999999,,cells/µL,False,,0.6203849999999999,CART and B cell follow up,AI16,,
+BN10,ALL,D90,90.0,±14,mốc theo lịch,cart_pb,1.21903,,cells/µL,False,,1.21903,CART and B cell follow up,AJ16,,
+BN10,ALL,D180,180.0,±14,mốc theo lịch,cart_pb,2.0162,,cells/µL,False,,2.0162,CART and B cell follow up,AK16,,
+BN10,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.144,,%,False,,0.144,CART and B cell follow up,AM16,,
+BN10,ALL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,2.6362,,%,False,,2.6362,CART and B cell follow up,AN16,,
+BN10,ALL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,9.1707,,%,False,,9.1707,CART and B cell follow up,AO16,,
+BN10,ALL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,3.047,,%,False,,3.047,CART and B cell follow up,AP16,,
+BN10,ALL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,0.44,,%,False,,0.44,CART and B cell follow up,AQ16,,
+BN10,ALL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,0.2255,,%,False,,0.2255,CART and B cell follow up,AR16,,
+BN10,ALL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,0.07,,%,False,,0.07,CART and B cell follow up,AS16,,
+BN10,ALL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,0.0877,,%,False,,0.0877,CART and B cell follow up,AT16,,
+BN10,ALL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,0.1186,,%,False,,0.1186,CART and B cell follow up,AU16,,
+BN10,ALL,baseline,,,,crs_any,0.0,,0/1,False,,0,Clinical Raw data,AB7,,CRS độ >= 1
+BN10,ALL,baseline,,,,crs_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AB7,,
+BN10,ALL,baseline,,,,death,0.0,,0/1,False,,có,Hiệu quảSurvival,P16,,
+BN10,ALL,baseline,,,,diagnosis,,ALL,,False,,ALL,Patient info,F18,,
+BN10,ALL,baseline,,,,disease_status,,Relapsed,,False,,relap,Hiệu quảSurvival,F16,,
+BN10,ALL,baseline,,,,followup_days,425.0,,ngày,False,,,Hiệu quảSurvival,S16,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN10,ALL,baseline,,,,hospital_stay_post_infusion,33.0,,ngày,False,,,Clinical Raw data,J7:K7,,
+BN10,ALL,baseline,,,,hospital_stay_total,44.0,,ngày,False,,,Clinical Raw data,H7:K7,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN10,ALL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL7,,
+BN10,ALL,baseline,0.0,,baseline (trước truyền),igg,586.6,,mg/dL,False,,586.6,Hiệu quảSurvival,AA16,,
+BN10,ALL,follow_up,31.0,,ngày đo thực tế,igg,352.0,,mg/dL,False,,15/4/2024: 352,Hiệu quảSurvival,AB16,,
+BN10,ALL,follow_up,60.0,,ngày đo thực tế,igg,435.0,,mg/dL,False,,14/5/2024: 435,Hiệu quảSurvival,AB16,,
+BN10,ALL,follow_up,186.0,,ngày đo thực tế,igg,345.0,,mg/dL,False,,17/9/2024: 345,Hiệu quảSurvival,AB16,,
+BN10,ALL,follow_up,377.0,,ngày đo thực tế,igg,596.0,,mg/dL,False,,27/3/2025: 596,Hiệu quảSurvival,AB16,,
+BN10,ALL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD16,,hồi phục khi IgG > 700 mg/dL
+BN10,ALL,il6_peak,,,không rõ ngày,il6,4.0,,pg/mL,False,,4,Clinical Raw data,AI7,,
+BN10,ALL,il6_pre,-1.0,,quy ước D-1,il6,1.5,,pg/mL,True,1.5,< 1.50,Clinical Raw data,AF7,,"dưới ngưỡng phát hiện, lưu giá trị = ngưỡng"
+BN10,ALL,pre,0.0,,mốc theo lịch,mrd,0.0007,,chưa rõ,False,,0.0007,Hiệu quảSurvival,U16,unit_unclear,
+BN10,ALL,M1,30.0,,mốc theo lịch,mrd,0.0009,,chưa rõ,False,,0.0009,Hiệu quảSurvival,V16,unit_unclear,
+BN10,ALL,M3,90.0,,mốc theo lịch,mrd,0.0006,,chưa rõ,False,,0.0006,Hiệu quảSurvival,W16,unit_unclear,
+BN10,ALL,baseline,,,,n_prior_lines,1.0,,phác đồ,False,,1,Hiệu quảSurvival,G16,,
+BN10,ALL,baseline,,,,os_days,425.0,,ngày,False,,,Hiệu quảSurvival,S16,,
+BN10,ALL,baseline,,,,os_event,0.0,,0/1,False,,,Hiệu quảSurvival,R16,,
+BN10,ALL,baseline,,,,outcome_group,,Durable CR,,False,,,Hiệu quảSurvival,K16:N16,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN10,ALL,baseline,,,kiểm duyệt tại ngày khóa số liệu,pfs_days,425.0,,ngày,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN10,ALL,baseline,,,,pfs_event,0.0,,0/1,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN10,ALL,D30,30.0,±2,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,J16,,
+BN10,ALL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K16,,
+BN10,ALL,D180,180.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,L16,,
+BN10,ALL,baseline,,,,sex,,Female,,False,,Female,Patient info,I18,,
+BN10,ALL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR7,,
+BN10,ALL,baseline,,,,tocilizumab,0.0,,0/1,False,,không,Clinical Raw data,AM7,,
+BN10,ALL,baseline,,,,tumor_size_pre,,NA,,False,,NA,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN11,NHL,baseline,,,,age,32.0,,năm,False,,32,Patient info,H7,,
+BN11,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm,1.55,,cells/µL,False,,1550,CART and B cell follow up,AY17,,đổi cells/mL -> cells/µL
+BN11,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.02,,%,False,,0.02,CART and B cell follow up,BC17,,
+BN11,NHL,apheresis,,,không rõ ngày,bcell_pb,0.804,,cells/µL,False,,804,CART and B cell follow up,E17,,đổi cells/mL -> cells/µL
+BN11,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,0.502,,cells/µL,False,,502,CART and B cell follow up,F17,,đổi cells/mL -> cells/µL
+BN11,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,1.2,,cells/µL,False,,1200,CART and B cell follow up,G17,,đổi cells/mL -> cells/µL
+BN11,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.251,,cells/µL,False,,251,CART and B cell follow up,H17,,đổi cells/mL -> cells/µL
+BN11,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.501,,cells/µL,False,,501,CART and B cell follow up,I17,,đổi cells/mL -> cells/µL
+BN11,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.802,,cells/µL,False,,802,CART and B cell follow up,J17,,đổi cells/mL -> cells/µL
+BN11,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb,1.0,,cells/µL,False,,1000,CART and B cell follow up,K17,,đổi cells/mL -> cells/µL
+BN11,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.9520000000000001,,cells/µL,False,,952,CART and B cell follow up,L17,,đổi cells/mL -> cells/µL
+BN11,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,M17,,đổi cells/mL -> cells/µL
+BN11,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.903,,cells/µL,False,,903,CART and B cell follow up,N17,,đổi cells/mL -> cells/µL
+BN11,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,O17,zero_reported,đổi cells/mL -> cells/µL
+BN11,NHL,apheresis,,,không rõ ngày,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,Q17,,
+BN11,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,R17,,
+BN11,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,S17,,
+BN11,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,T17,,
+BN11,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,U17,,
+BN11,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,V17,,
+BN11,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,W17,,
+BN11,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,X17,,
+BN11,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,Y17,,
+BN11,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,Z17,,
+BN11,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,AA17,zero_reported,
+BN11,NHL,D90,90.0,±14,mốc theo lịch,cart_bm,84.1306,,cells/µL,False,,84.1306,CART and B cell follow up,BF17,,
+BN11,NHL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,5.6845,,%,False,,5.6845,CART and B cell follow up,BI17,,
+BN11,NHL,baseline,,,,cart_dose,1.81,,triệu tế bào/kg,False,,1.81,Hiệu quảSurvival,I5,,
+BN11,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,1.10494,,cells/µL,False,,1.10494,CART and B cell follow up,AC17,,
+BN11,NHL,D7,7.0,±1,mốc theo lịch,cart_pb,99.45144,,cells/µL,False,,99.45144,CART and B cell follow up,AD17,,
+BN11,NHL,D10,10.0,±1,mốc theo lịch,cart_pb,948.4233,,cells/µL,False,,948.4233,CART and B cell follow up,AE17,,
+BN11,NHL,D14,14.0,±2,mốc theo lịch,cart_pb,2194.33869,,cells/µL,False,,2194.33869,CART and B cell follow up,AF17,,
+BN11,NHL,D21,21.0,±2,mốc theo lịch,cart_pb,1218.02496,,cells/µL,False,,1218.02496,CART and B cell follow up,AG17,,
+BN11,NHL,D30,30.0,±2,mốc theo lịch,cart_pb,564.72988,,cells/µL,False,,564.72988,CART and B cell follow up,AH17,,
+BN11,NHL,D60,60.0,±2,mốc theo lịch,cart_pb,109.16712,,cells/µL,False,,109.16712,CART and B cell follow up,AI17,,
+BN11,NHL,D90,90.0,±14,mốc theo lịch,cart_pb,96.56,,cells/µL,False,,96.56,CART and B cell follow up,AJ17,,
+BN11,NHL,D180,180.0,±14,mốc theo lịch,cart_pb,47.355,,cells/µL,False,,47.355,CART and B cell follow up,AK17,,
+BN11,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.11,,%,False,,0.11,CART and B cell follow up,AM17,,
+BN11,NHL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,8.57,,%,False,,8.57,CART and B cell follow up,AN17,,
+BN11,NHL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,43.307,,%,False,,43.307,CART and B cell follow up,AO17,,
+BN11,NHL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,50.2137,,%,False,,50.2137,CART and B cell follow up,AP17,,
+BN11,NHL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,47.58,,%,False,,47.58,CART and B cell follow up,AQ17,,
+BN11,NHL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,19.75,,%,False,,19.75,CART and B cell follow up,AR17,,
+BN11,NHL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,8.8038,,%,False,,8.8038,CART and B cell follow up,AS17,,
+BN11,NHL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,6.035,,%,False,,6.035,CART and B cell follow up,AT17,,
+BN11,NHL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,2.05,,%,False,,2.05,CART and B cell follow up,AU17,,
+BN11,NHL,baseline,,,,crs_any,1.0,,0/1,False,,1,Clinical Raw data,AB12,,CRS độ >= 1
+BN11,NHL,baseline,,,,crs_duration,1.0,,ngày,False,,1 ngày,Clinical Raw data,AE12,,
+BN11,NHL,baseline,,,,crs_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AB12,,
+BN11,NHL,baseline,,,,crs_onset_day,1.0,,ngày,False,,D1,Clinical Raw data,AD12,,
+BN11,NHL,baseline,,,,death,0.0,,0/1,False,,có,Hiệu quảSurvival,P5,,
+BN11,NHL,baseline,,,,diagnosis,,NHL,,False,,NHL,Patient info,F7,,
+BN11,NHL,baseline,,,,disease_status,,Relapsed,,False,,relap,Hiệu quảSurvival,F5,,
+BN11,NHL,baseline,,,,followup_days,406.0,,ngày,False,,,Hiệu quảSurvival,S5,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN11,NHL,baseline,,,,hospital_stay_post_infusion,21.0,,ngày,False,,,Clinical Raw data,J12:K12,,
+BN11,NHL,baseline,,,,hospital_stay_total,30.0,,ngày,False,,,Clinical Raw data,H12:K12,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN11,NHL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL12,,
+BN11,NHL,baseline,0.0,,baseline (trước truyền),igg,935.4,,mg/dL,False,,935.4,Hiệu quảSurvival,AA5,,
+BN11,NHL,follow_up,30.0,,ngày đo thực tế,igg,783.0,,mg/dL,False,,3/5/2024: 783,Hiệu quảSurvival,AB5,,
+BN11,NHL,follow_up,65.0,,ngày đo thực tế,igg,655.0,,mg/dL,False,,7/6/2024: 655,Hiệu quảSurvival,AB5,,
+BN11,NHL,follow_up,96.0,,ngày đo thực tế,igg,586.0,,mg/dL,False,,8/7/2024: 586,Hiệu quảSurvival,AB5,,
+BN11,NHL,follow_up,180.0,,ngày đo thực tế,igg,535.0,,mg/dL,False,,30/9/2024: 535,Hiệu quảSurvival,AB5,,
+BN11,NHL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD5,,hồi phục khi IgG > 700 mg/dL
+BN11,NHL,il6_peak,,,không rõ ngày,il6,25.0,,pg/mL,False,,25,Clinical Raw data,AI12,,
+BN11,NHL,il6_pre,-1.0,,quy ước D-1,il6,2.0,,pg/mL,False,,2,Clinical Raw data,AF12,,
+BN11,NHL,il6_crs_onset,1.0,,ngày khởi phát CRS,il6,10.0,,pg/mL,False,,10,Clinical Raw data,AG12,,
+BN11,NHL,il6_crs_end,2.0,,khởi phát + thời gian CRS,il6,5.3,,pg/mL,False,,5.3,Clinical Raw data,AJ12,,
+BN11,NHL,baseline,,,,n_prior_lines,2.0,,phác đồ,False,,2,Hiệu quảSurvival,G5,,
+BN11,NHL,baseline,,,,os_days,406.0,,ngày,False,,,Hiệu quảSurvival,S5,,
+BN11,NHL,baseline,,,,os_event,0.0,,0/1,False,,,Hiệu quảSurvival,R5,,
+BN11,NHL,baseline,,,,outcome_group,,Durable CR,,False,,,Hiệu quảSurvival,K5:N5,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN11,NHL,baseline,,,kiểm duyệt tại ngày khóa số liệu,pfs_days,406.0,,ngày,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN11,NHL,baseline,,,,pfs_event,0.0,,0/1,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN11,NHL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K5,,
+BN11,NHL,D180,180.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,L5,,
+BN11,NHL,baseline,,,,sex,,Male,,False,,Male,Patient info,I7,,
+BN11,NHL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR12,,
+BN11,NHL,baseline,,,,temp_max,38.3,,°C,False,,38.3,Clinical Raw data,AK12,,nhiệt độ cao nhất trong đợt CRS
+BN11,NHL,baseline,,,,tocilizumab,0.0,,0/1,False,,không,Clinical Raw data,AM12,,
+BN11,NHL,baseline,,,,tumor_size_pre,,Nil,,False,,Nil,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN12,ALL,baseline,,,,age,50.0,,năm,False,,50,Patient info,H19,conflict,"Patient info=50, Clinical=40, bảng tóm tắt=50; chọn 50 (2/3 nguồn)"
+BN12,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm,0.802,,cells/µL,False,,802,CART and B cell follow up,AX18,,đổi cells/mL -> cells/µL
+BN12,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm,0.1,,cells/µL,False,,100,CART and B cell follow up,AY18,,đổi cells/mL -> cells/µL
+BN12,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm_pct,0.05,,%,False,,0.05,CART and B cell follow up,BB18,,
+BN12,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.01,,%,False,,0.01,CART and B cell follow up,BC18,,
+BN12,ALL,apheresis,,,không rõ ngày,bcell_pb,2.91,,cells/µL,False,,2910,CART and B cell follow up,E18,,đổi cells/mL -> cells/µL
+BN12,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,0.603,,cells/µL,False,,603,CART and B cell follow up,F18,,đổi cells/mL -> cells/µL
+BN12,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,1.3800000000000001,,cells/µL,False,,1380,CART and B cell follow up,G18,,đổi cells/mL -> cells/µL
+BN12,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,H18,,đổi cells/mL -> cells/µL
+BN12,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.050100000000000006,,cells/µL,False,,50.1,CART and B cell follow up,I18,,đổi cells/mL -> cells/µL
+BN12,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.7030000000000001,,cells/µL,False,,703,CART and B cell follow up,J18,,đổi cells/mL -> cells/µL
+BN12,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.2,,cells/µL,False,,200,CART and B cell follow up,K18,,đổi cells/mL -> cells/µL
+BN12,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,L18,zero_reported,đổi cells/mL -> cells/µL
+BN12,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,M18,zero_reported,đổi cells/mL -> cells/µL
+BN12,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.050100000000000006,,cells/µL,False,,50.1,CART and B cell follow up,N18,,đổi cells/mL -> cells/µL
+BN12,ALL,apheresis,,,không rõ ngày,bcell_pb_pct,0.14,,%,False,,0.14,CART and B cell follow up,Q18,,
+BN12,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.05,,%,False,,0.05,CART and B cell follow up,R18,,
+BN12,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.67,,%,False,,0.67,CART and B cell follow up,S18,,
+BN12,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,T18,,
+BN12,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,U18,zero_reported,
+BN12,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.05,,%,False,,0.05,CART and B cell follow up,V18,,
+BN12,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,W18,,
+BN12,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,X18,zero_reported,
+BN12,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,Y18,zero_reported,
+BN12,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,Z18,zero_reported,
+BN12,ALL,pre,0.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,W8,,đổi tỷ lệ -> %
+BN12,ALL,M1,30.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,X8,,đổi tỷ lệ -> %
+BN12,ALL,M3,90.0,,mốc theo lịch,blast_bm,3.0,,%,False,,0.03,Clinical Raw data,Y8,,đổi tỷ lệ -> %
+BN12,ALL,D30,30.0,±2,mốc theo lịch,cart_bm,31.849276999999997,,cells/µL,False,,31.849276999999997,CART and B cell follow up,BE18,,
+BN12,ALL,D90,90.0,±14,mốc theo lịch,cart_bm,4.575584,,cells/µL,False,,4.575584,CART and B cell follow up,BF18,,
+BN12,ALL,D30,30.0,±2,mốc theo lịch,cart_bm_pct,3.8699,,%,False,,3.8699,CART and B cell follow up,BH18,,
+BN12,ALL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,0.8411,,%,False,,0.8411,CART and B cell follow up,BI18,,
+BN12,ALL,baseline,,,,cart_dose,1.97,,triệu tế bào/kg,False,,1.97,Hiệu quảSurvival,I17,,
+BN12,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,0.2642562,,cells/µL,False,,0.2642562,CART and B cell follow up,AC18,,
+BN12,ALL,D7,7.0,±1,mốc theo lịch,cart_pb,764.4858,,cells/µL,False,,764.4858,CART and B cell follow up,AD18,,
+BN12,ALL,D10,10.0,±1,mốc theo lịch,cart_pb,788.94153,,cells/µL,False,,788.94153,CART and B cell follow up,AE18,,
+BN12,ALL,D14,14.0,±2,mốc theo lịch,cart_pb,167.77134399999997,,cells/µL,False,,167.77134399999997,CART and B cell follow up,AF18,,
+BN12,ALL,D21,21.0,±2,mốc theo lịch,cart_pb,87.69,,cells/µL,False,,87.69,CART and B cell follow up,AG18,,
+BN12,ALL,D30,30.0,±2,mốc theo lịch,cart_pb,30.306974999999998,,cells/µL,False,,30.306974999999998,CART and B cell follow up,AH18,,
+BN12,ALL,D60,60.0,±2,mốc theo lịch,cart_pb,4.067415,,cells/µL,False,,4.067415,CART and B cell follow up,AI18,,
+BN12,ALL,D90,90.0,±14,mốc theo lịch,cart_pb,4.441696,,cells/µL,False,,4.441696,CART and B cell follow up,AJ18,,
+BN12,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,1.28,,%,False,,1.28,CART and B cell follow up,AM18,,
+BN12,ALL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,49.01,,%,False,,49.01,CART and B cell follow up,AN18,,
+BN12,ALL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,55.95,,%,False,,55.95,CART and B cell follow up,AO18,,
+BN12,ALL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,43.9192,,%,False,,43.9192,CART and B cell follow up,AP18,,
+BN12,ALL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,23.3221,,%,False,,23.3221,CART and B cell follow up,AQ18,,
+BN12,ALL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,6.1725,,%,False,,6.1725,CART and B cell follow up,AR18,,
+BN12,ALL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,0.9801,,%,False,,0.9801,CART and B cell follow up,AS18,,
+BN12,ALL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,0.8848,,%,False,,0.8848,CART and B cell follow up,AT18,,
+BN12,ALL,baseline,,,,crs_any,1.0,,0/1,False,,1,Clinical Raw data,AB8,,CRS độ >= 1
+BN12,ALL,baseline,,,,crs_duration,6.0,,ngày,False,,6 ngày,Clinical Raw data,AE8,,
+BN12,ALL,baseline,,,,crs_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AB8,,
+BN12,ALL,baseline,,,,crs_onset_day,1.0,,ngày,False,,D1,Clinical Raw data,AD8,,
+BN12,ALL,baseline,,,,death,1.0,,0/1,False,,2024-12-13,Hiệu quảSurvival,R17,,
+BN12,ALL,baseline,,,,death_cause,,Bệnh tiến triển,,False,,tử vong (10-Aug-2024 bệnh tiến triển),Hiệu quảSurvival,M17,,
+BN12,ALL,baseline,,,,death_day,233.0,,ngày,False,,2024-12-13,Hiệu quảSurvival,R17,conflict,"Survival!R=2024-12-13, Clinical!AV=2024-12-13, ghi chú Survival!M=2024-08-10; chọn 2024-12-13 (2 nguồn khớp, và ngày ở ghi chú sớm hơn cả ngày tái phát)"
+BN12,ALL,baseline,,,,diagnosis,,ALL,,False,,ALL,Patient info,F19,,
+BN12,ALL,baseline,,,,disease_status,,Relapsed,,False,,relap,Hiệu quảSurvival,F17,,
+BN12,ALL,baseline,,,,followup_days,233.0,,ngày,False,,,Hiệu quảSurvival,S17,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN12,ALL,baseline,,,,hospital_stay_post_infusion,28.0,,ngày,False,,,Clinical Raw data,J8:K8,,
+BN12,ALL,baseline,,,,hospital_stay_total,37.0,,ngày,False,,,Clinical Raw data,H8:K8,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN12,ALL,baseline,,,,icans_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AL8,,
+BN12,ALL,baseline,0.0,,baseline (trước truyền),igg,1226.1,,mg/dL,False,,1226.1,Hiệu quảSurvival,AA17,,
+BN12,ALL,follow_up,28.0,,ngày đo thực tế,igg,648.0,,mg/dL,False,,22/5/2024: 648,Hiệu quảSurvival,AB17,,
+BN12,ALL,follow_up,61.0,,ngày đo thực tế,igg,569.0,,mg/dL,False,,24/6/2024: 569,Hiệu quảSurvival,AB17,,
+BN12,ALL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD17,,hồi phục khi IgG > 700 mg/dL
+BN12,ALL,il6_peak,,,không rõ ngày,il6,6785.0,,pg/mL,False,,6785,Clinical Raw data,AI8,,
+BN12,ALL,il6_pre,-1.0,,quy ước D-1,il6,3.0,,pg/mL,False,,3,Clinical Raw data,AF8,,
+BN12,ALL,il6_crs_onset,1.0,,ngày khởi phát CRS,il6,148.0,,pg/mL,False,,148,Clinical Raw data,AG8,,
+BN12,ALL,il6_pre_toci,1.5,,khởi phát + giờ dùng Toci,il6,499.0,,pg/mL,False,,499,Clinical Raw data,AH8,,
+BN12,ALL,il6_crs_end,7.0,,khởi phát + thời gian CRS,il6,221.0,,pg/mL,False,,221,Clinical Raw data,AJ8,,
+BN12,ALL,pre,0.0,,mốc theo lịch,mrd,0.0008,,chưa rõ,False,,0.0008,Hiệu quảSurvival,U17,unit_unclear,
+BN12,ALL,M1,30.0,,mốc theo lịch,mrd,0.0003,,chưa rõ,False,,0.0003,Hiệu quảSurvival,V17,unit_unclear,
+BN12,ALL,M3,90.0,,mốc theo lịch,mrd,0.001,,chưa rõ,False,,0.001,Hiệu quảSurvival,W17,unit_unclear,
+BN12,ALL,baseline,,,,n_prior_lines,2.0,,phác đồ,False,,2,Hiệu quảSurvival,G17,,
+BN12,ALL,baseline,,,,os_days,233.0,,ngày,False,,,Hiệu quảSurvival,S17,,
+BN12,ALL,baseline,,,,os_event,1.0,,0/1,False,,,Hiệu quảSurvival,R17,,
+BN12,ALL,baseline,,,,outcome_group,,Relapse,,False,,,Hiệu quảSurvival,K17:N17,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN12,ALL,baseline,,,ngày tái phát,pfs_days,125.0,,ngày,False,,,Hiệu quảSurvival,,,ngày tái phát
+BN12,ALL,baseline,,,,pfs_event,1.0,,0/1,False,,,Hiệu quảSurvival,,,ngày tái phát
+BN12,ALL,baseline,,,,relapse_day,125.0,,ngày,False,,2024-08-27,Hiệu quảSurvival,N17,conflict,"Clinical!AU8 ghi 2024-08-29, lệch 2 ngày; dùng sheet Survival"
+BN12,ALL,D30,30.0,±2,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,J17,,
+BN12,ALL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K17,,
+BN12,ALL,D180,180.0,±14,mốc theo lịch,response,,Relapse,,False,,tái phát ,Hiệu quảSurvival,L17,,
+BN12,ALL,baseline,,,,sex,,Female,,False,,Female,Patient info,I19,,
+BN12,ALL,baseline,,,,steroid,1.0,,0/1,False,,có,Clinical Raw data,AR8,,
+BN12,ALL,baseline,,,,temp_max,39.9,,°C,False,,39.9,Clinical Raw data,AK8,,nhiệt độ cao nhất trong đợt CRS
+BN12,ALL,baseline,,,,toci_hours_after_crs,12.0,,giờ,False,,12,Clinical Raw data,AO8,,
+BN12,ALL,baseline,,,,tocilizumab,1.0,,0/1,False,,có,Clinical Raw data,AM8,,
+BN12,ALL,baseline,,,,tocilizumab_dose,10.0,,chưa rõ,False,,10,Clinical Raw data,AN8,unit_unclear,file không ghi đơn vị (có thể là số liều)
+BN12,ALL,baseline,,,,tumor_size_pre,,NA,,False,,NA,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN13,NHL,baseline,,,,age,38.0,,năm,False,,38,Patient info,H8,,
+BN13,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm,1.6,,cells/µL,False,,1600,CART and B cell follow up,AY19,,đổi cells/mL -> cells/µL
+BN13,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.04,,%,False,,0.04,CART and B cell follow up,BC19,,
+BN13,NHL,apheresis,,,không rõ ngày,bcell_pb,1.31,,cells/µL,False,,1310,CART and B cell follow up,E19,,đổi cells/mL -> cells/µL
+BN13,NHL,last_visit,,,không rõ ngày,bcell_pb,0.401,,cells/µL,False,,401,CART and B cell follow up,P19,,đổi cells/mL -> cells/µL
+BN13,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,F19,,đổi cells/mL -> cells/µL
+BN13,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,0.15,,cells/µL,False,,150,CART and B cell follow up,G19,,đổi cells/mL -> cells/µL
+BN13,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.050100000000000006,,cells/µL,False,,50.1,CART and B cell follow up,H19,,đổi cells/mL -> cells/µL
+BN13,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.050100000000000006,,cells/µL,False,,50.1,CART and B cell follow up,I19,,đổi cells/mL -> cells/µL
+BN13,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,J19,,đổi cells/mL -> cells/µL
+BN13,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.15,,cells/µL,False,,150,CART and B cell follow up,K19,,đổi cells/mL -> cells/µL
+BN13,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.804,,cells/µL,False,,804,CART and B cell follow up,L19,,đổi cells/mL -> cells/µL
+BN13,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb,1.35,,cells/µL,False,,1350,CART and B cell follow up,M19,,đổi cells/mL -> cells/µL
+BN13,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.9520000000000001,,cells/µL,False,,952,CART and B cell follow up,N19,,đổi cells/mL -> cells/µL
+BN13,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb,1.45,,cells/µL,False,,1450,CART and B cell follow up,O19,,đổi cells/mL -> cells/µL
+BN13,NHL,apheresis,,,không rõ ngày,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,Q19,,
+BN13,NHL,last_visit,,,không rõ ngày,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,AB19,,
+BN13,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,R19,,
+BN13,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,S19,,
+BN13,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,T19,,
+BN13,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,U19,zero_reported,
+BN13,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,V19,zero_reported,
+BN13,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,W19,,
+BN13,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.04,,%,False,,0.04,CART and B cell follow up,X19,,
+BN13,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.05,,%,False,,0.05,CART and B cell follow up,Y19,,
+BN13,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,Z19,,
+BN13,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,0.04,,%,False,,0.04,CART and B cell follow up,AA19,,
+BN13,NHL,D90,90.0,±14,mốc theo lịch,cart_bm,4.77972,,cells/µL,False,,4.77972,CART and B cell follow up,BF19,,
+BN13,NHL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,0.4686,,%,False,,0.4686,CART and B cell follow up,BI19,,
+BN13,NHL,baseline,,,,cart_dose,2.09,,triệu tế bào/kg,False,,2.09,Hiệu quảSurvival,I6,,
+BN13,NHL,last_visit,,,không rõ ngày,cart_pb,2.59,,cells/µL,False,,2.59,CART and B cell follow up,AL19,,
+BN13,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,0.6204796,,cells/µL,False,,0.6204796,CART and B cell follow up,AC19,,
+BN13,NHL,D7,7.0,±1,mốc theo lịch,cart_pb,29.035552000000003,,cells/µL,False,,29.035552000000003,CART and B cell follow up,AD19,,
+BN13,NHL,D10,10.0,±1,mốc theo lịch,cart_pb,76.827548,,cells/µL,False,,76.827548,CART and B cell follow up,AE19,,
+BN13,NHL,D14,14.0,±2,mốc theo lịch,cart_pb,142.49995,,cells/µL,False,,142.49995,CART and B cell follow up,AF19,,
+BN13,NHL,D21,21.0,±2,mốc theo lịch,cart_pb,21.248793999999997,,cells/µL,False,,21.248793999999997,CART and B cell follow up,AG19,,
+BN13,NHL,D30,30.0,±2,mốc theo lịch,cart_pb,3.6532160000000005,,cells/µL,False,,3.6532160000000005,CART and B cell follow up,AH19,,
+BN13,NHL,D60,60.0,±2,mốc theo lịch,cart_pb,3.3681900000000002,,cells/µL,False,,3.3681900000000002,CART and B cell follow up,AI19,,
+BN13,NHL,D90,90.0,±14,mốc theo lịch,cart_pb,1.8409200000000003,,cells/µL,False,,1.8409200000000003,CART and B cell follow up,AJ19,,
+BN13,NHL,D180,180.0,±14,mốc theo lịch,cart_pb,3.44968,,cells/µL,False,,3.44968,CART and B cell follow up,AK19,,
+BN13,NHL,last_visit,,,không rõ ngày,cart_pb_pct,0.25,,%,False,,0.25,CART and B cell follow up,AV19,,
+BN13,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.7019,,%,False,,0.7019,CART and B cell follow up,AM19,,
+BN13,NHL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,15.9536,,%,False,,15.9536,CART and B cell follow up,AN19,,
+BN13,NHL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,17.9924,,%,False,,17.9924,CART and B cell follow up,AO19,,
+BN13,NHL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,18.2225,,%,False,,18.2225,CART and B cell follow up,AP19,,
+BN13,NHL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,2.8294,,%,False,,2.8294,CART and B cell follow up,AQ19,,
+BN13,NHL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,0.5552,,%,False,,0.5552,CART and B cell follow up,AR19,,
+BN13,NHL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,0.4515,,%,False,,0.4515,CART and B cell follow up,AS19,,
+BN13,NHL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,0.276,,%,False,,0.276,CART and B cell follow up,AT19,,
+BN13,NHL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,0.3317,,%,False,,0.3317,CART and B cell follow up,AU19,,
+BN13,NHL,baseline,,,,crs_any,1.0,,0/1,False,,1,Clinical Raw data,AB13,,CRS độ >= 1
+BN13,NHL,baseline,,,,crs_duration,1.0,,ngày,False,,1 ngày,Clinical Raw data,AE13,,
+BN13,NHL,baseline,,,,crs_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AB13,,
+BN13,NHL,baseline,,,,crs_onset_day,1.0,,ngày,False,,D1,Clinical Raw data,AD13,,
+BN13,NHL,baseline,,,,death,0.0,,0/1,False,,có,Hiệu quảSurvival,P6,,
+BN13,NHL,baseline,,,,diagnosis,,NHL,,False,,NHL,Patient info,F8,,
+BN13,NHL,baseline,,,,disease_status,,Relapsed,,False,,relap,Hiệu quảSurvival,F6,,
+BN13,NHL,baseline,,,,followup_days,357.0,,ngày,False,,,Hiệu quảSurvival,S6,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN13,NHL,baseline,,,,hospital_stay_post_infusion,21.0,,ngày,False,,,Clinical Raw data,J13:K13,,
+BN13,NHL,baseline,,,,hospital_stay_total,41.0,,ngày,False,,,Clinical Raw data,H13:K13,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN13,NHL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL13,,
+BN13,NHL,baseline,0.0,,baseline (trước truyền),igg,1126.8,,mg/dL,False,,1126.8,Hiệu quảSurvival,AA6,,
+BN13,NHL,follow_up,31.0,,ngày đo thực tế,igg,1009.0,,mg/dL,False,,22/6/2024: 1009,Hiệu quảSurvival,AB6,,
+BN13,NHL,follow_up,61.0,,ngày đo thực tế,igg,815.0,,mg/dL,False,,22/7/2024: 815,Hiệu quảSurvival,AB6,,
+BN13,NHL,follow_up,91.0,,ngày đo thực tế,igg,733.0,,mg/dL,False,,21/8/2024: 733,Hiệu quảSurvival,AB6,,
+BN13,NHL,follow_up,180.0,,ngày đo thực tế,igg,650.0,,mg/dL,False,,18/11/2024: 650,Hiệu quảSurvival,AB6,,
+BN13,NHL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD6,,hồi phục khi IgG > 700 mg/dL
+BN13,NHL,il6_peak,,,không rõ ngày,il6,32.0,,pg/mL,False,,32,Clinical Raw data,AI13,,
+BN13,NHL,il6_pre,-1.0,,quy ước D-1,il6,1.5,,pg/mL,True,1.5,< 1.50,Clinical Raw data,AF13,,"dưới ngưỡng phát hiện, lưu giá trị = ngưỡng"
+BN13,NHL,il6_crs_onset,1.0,,ngày khởi phát CRS,il6,32.0,,pg/mL,False,,32,Clinical Raw data,AG13,,
+BN13,NHL,il6_crs_end,2.0,,khởi phát + thời gian CRS,il6,9.0,,pg/mL,False,,9,Clinical Raw data,AJ13,,
+BN13,NHL,baseline,,,,n_prior_lines,5.0,,phác đồ,False,,5,Hiệu quảSurvival,G6,,
+BN13,NHL,baseline,,,,os_days,357.0,,ngày,False,,,Hiệu quảSurvival,S6,,
+BN13,NHL,baseline,,,,os_event,0.0,,0/1,False,,,Hiệu quảSurvival,R6,,
+BN13,NHL,baseline,,,,outcome_group,,Durable CR,,False,,,Hiệu quảSurvival,K6:N6,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN13,NHL,baseline,,,kiểm duyệt tại ngày khóa số liệu,pfs_days,357.0,,ngày,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN13,NHL,baseline,,,,pfs_event,0.0,,0/1,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN13,NHL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K6,,
+BN13,NHL,D180,180.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,L6,,
+BN13,NHL,baseline,,,,sex,,Male,,False,,Male,Patient info,I8,,
+BN13,NHL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR13,,
+BN13,NHL,baseline,,,,temp_max,38.0,,°C,False,,38,Clinical Raw data,AK13,,nhiệt độ cao nhất trong đợt CRS
+BN13,NHL,baseline,,,,tocilizumab,0.0,,0/1,False,,không,Clinical Raw data,AM13,,
+BN13,NHL,baseline,,,,tumor_size_pre,,Nil,,False,,Nil,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN14,NHL,baseline,,,,age,40.0,,năm,False,,40,Patient info,H9,,
+BN14,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm,1.1520000000000001,,cells/µL,False,,1152,CART and B cell follow up,AY20,,đổi cells/mL -> cells/µL
+BN14,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.05,,%,False,,0.05,CART and B cell follow up,BC20,,
+BN14,NHL,apheresis,,,không rõ ngày,bcell_pb,1.1,,cells/µL,False,,1100,CART and B cell follow up,E20,,đổi cells/mL -> cells/µL
+BN14,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,0.651,,cells/µL,False,,651,CART and B cell follow up,F20,,đổi cells/mL -> cells/µL
+BN14,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,G20,,đổi cells/mL -> cells/µL
+BN14,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,H20,,đổi cells/mL -> cells/µL
+BN14,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,I20,zero_reported,đổi cells/mL -> cells/µL
+BN14,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,J20,zero_reported,đổi cells/mL -> cells/µL
+BN14,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.501,,cells/µL,False,,501,CART and B cell follow up,K20,,đổi cells/mL -> cells/µL
+BN14,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.35100000000000003,,cells/µL,False,,351,CART and B cell follow up,L20,,đổi cells/mL -> cells/µL
+BN14,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,M20,zero_reported,đổi cells/mL -> cells/µL
+BN14,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.26680000000000004,,cells/µL,False,,266.8,CART and B cell follow up,N20,,đổi cells/mL -> cells/µL
+BN14,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb,0.050100000000000006,,cells/µL,False,,50.1,CART and B cell follow up,O20,,đổi cells/mL -> cells/µL
+BN14,NHL,apheresis,,,không rõ ngày,bcell_pb_pct,0.05,,%,False,,0.05,CART and B cell follow up,Q20,,
+BN14,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.08,,%,False,,0.08,CART and B cell follow up,R20,,
+BN14,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.09,,%,False,,0.09,CART and B cell follow up,S20,,
+BN14,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,T20,,
+BN14,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,U20,zero_reported,
+BN14,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,V20,zero_reported,
+BN14,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,W20,,
+BN14,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,X20,,
+BN14,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,Y20,zero_reported,
+BN14,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,Z20,,
+BN14,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,AA20,zero_reported,
+BN14,NHL,D90,90.0,±14,mốc theo lịch,cart_bm,3.478,,cells/µL,False,,3.478,CART and B cell follow up,BF20,,
+BN14,NHL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,0.74,,%,False,,0.74,CART and B cell follow up,BI20,,
+BN14,NHL,baseline,,,,cart_dose,1.6,,triệu tế bào/kg,False,,1.6,Hiệu quảSurvival,I7,,
+BN14,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,0.0757229,,cells/µL,False,,0.0757229,CART and B cell follow up,AC20,,
+BN14,NHL,D7,7.0,±1,mốc theo lịch,cart_pb,27.182154999999998,,cells/µL,False,,27.182154999999998,CART and B cell follow up,AD20,,
+BN14,NHL,D10,10.0,±1,mốc theo lịch,cart_pb,82.662372,,cells/µL,False,,82.662372,CART and B cell follow up,AE20,,
+BN14,NHL,D14,14.0,±2,mốc theo lịch,cart_pb,82.88945600000001,,cells/µL,False,,82.88945600000001,CART and B cell follow up,AF20,,
+BN14,NHL,D21,21.0,±2,mốc theo lịch,cart_pb,67.903017,,cells/µL,False,,67.903017,CART and B cell follow up,AG20,,
+BN14,NHL,D30,30.0,±2,mốc theo lịch,cart_pb,14.776440000000003,,cells/µL,False,,14.776440000000003,CART and B cell follow up,AH20,,
+BN14,NHL,D60,60.0,±2,mốc theo lịch,cart_pb,3.9788000000000006,,cells/µL,False,,3.9788000000000006,CART and B cell follow up,AI20,,
+BN14,NHL,D90,90.0,±14,mốc theo lịch,cart_pb,2.8507,,cells/µL,False,,2.8507,CART and B cell follow up,AJ20,,
+BN14,NHL,D180,180.0,±14,mốc theo lịch,cart_pb,3.1795500000000003,,cells/µL,False,,3.1795500000000003,CART and B cell follow up,AK20,,
+BN14,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.1679,,%,False,,0.1679,CART and B cell follow up,AM20,,
+BN14,NHL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,19.0085,,%,False,,19.0085,CART and B cell follow up,AN20,,
+BN14,NHL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,35.3258,,%,False,,35.3258,CART and B cell follow up,AO20,,
+BN14,NHL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,28.3868,,%,False,,28.3868,CART and B cell follow up,AP20,,
+BN14,NHL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,17.0183,,%,False,,17.0183,CART and B cell follow up,AQ20,,
+BN14,NHL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,1.0052,,%,False,,1.0052,CART and B cell follow up,AR20,,
+BN14,NHL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,0.343,,%,False,,0.343,CART and B cell follow up,AS20,,
+BN14,NHL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,0.29,,%,False,,0.29,CART and B cell follow up,AT20,,
+BN14,NHL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,0.1551,,%,False,,0.1551,CART and B cell follow up,AU20,,
+BN14,NHL,baseline,,,,crs_any,0.0,,0/1,False,,0,Clinical Raw data,AB14,,CRS độ >= 1
+BN14,NHL,baseline,,,,crs_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AB14,,
+BN14,NHL,baseline,,,,death,0.0,,0/1,False,,có,Hiệu quảSurvival,P7,,
+BN14,NHL,baseline,,,,diagnosis,,NHL,,False,,NHL,Patient info,F9,,
+BN14,NHL,baseline,,,,disease_status,,Refractory,,False,,refact,Hiệu quảSurvival,F7,,
+BN14,NHL,baseline,,,,followup_days,317.0,,ngày,False,,,Hiệu quảSurvival,S7,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN14,NHL,baseline,,,,hospital_stay_post_infusion,21.0,,ngày,False,,,Clinical Raw data,J14:K14,,
+BN14,NHL,baseline,,,,hospital_stay_total,31.0,,ngày,False,,,Clinical Raw data,H14:K14,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN14,NHL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL14,,
+BN14,NHL,baseline,0.0,,baseline (trước truyền),igg,1774.9,,mg/dL,False,,1774.9,Hiệu quảSurvival,AA7,,
+BN14,NHL,follow_up,30.0,,ngày đo thực tế,igg,1245.0,,mg/dL,False,,31/7/2024: 1245,Hiệu quảSurvival,AB7,,
+BN14,NHL,follow_up,60.0,,ngày đo thực tế,igg,1213.0,,mg/dL,False,,30/8/2024: 1213,Hiệu quảSurvival,AB7,,
+BN14,NHL,follow_up,91.0,,ngày đo thực tế,igg,1096.0,,mg/dL,False,,30/9/2024: 1096,Hiệu quảSurvival,AB7,,
+BN14,NHL,follow_up,182.0,,ngày đo thực tế,igg,1170.0,,mg/dL,False,,30/12/2024: 1170,Hiệu quảSurvival,AB7,,
+BN14,NHL,baseline,,,,igg_recovered,1.0,,0/1,False,,có,Hiệu quảSurvival,AD7,,hồi phục khi IgG > 700 mg/dL
+BN14,NHL,il6_peak,,,không rõ ngày,il6,13.6,,pg/mL,False,,13.6,Clinical Raw data,AI14,,
+BN14,NHL,il6_pre,-1.0,,quy ước D-1,il6,1.83,,pg/mL,False,,1.83,Clinical Raw data,AF14,,
+BN14,NHL,baseline,,,,n_prior_lines,3.0,,phác đồ,False,,3,Hiệu quảSurvival,G7,,
+BN14,NHL,baseline,,,,os_days,317.0,,ngày,False,,,Hiệu quảSurvival,S7,,
+BN14,NHL,baseline,,,,os_event,0.0,,0/1,False,,,Hiệu quảSurvival,R7,,
+BN14,NHL,baseline,,,,outcome_group,,Durable CR,,False,,,Hiệu quảSurvival,K7:N7,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN14,NHL,baseline,,,kiểm duyệt tại ngày khóa số liệu,pfs_days,317.0,,ngày,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN14,NHL,baseline,,,,pfs_event,0.0,,0/1,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN14,NHL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K7,,
+BN14,NHL,D180,180.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,L7,,
+BN14,NHL,baseline,,,,sex,,Female,,False,,Female,Patient info,I9,,
+BN14,NHL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR14,,
+BN14,NHL,baseline,,,,tocilizumab,0.0,,0/1,False,,không,Clinical Raw data,AM14,,
+BN14,NHL,baseline,,,,tumor_size_pre,,8x19mm,,False,,8x19mm,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN15,NHL,baseline,,,,age,45.0,,năm,False,,45,Patient info,H10,,
+BN15,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm,1.2,,cells/µL,False,,1200,CART and B cell follow up,AY21,,đổi cells/mL -> cells/µL
+BN15,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.02,,%,False,,0.02,CART and B cell follow up,BC21,,
+BN15,NHL,apheresis,,,không rõ ngày,bcell_pb,393.0,,cells/µL,False,,393000,CART and B cell follow up,E21,,đổi cells/mL -> cells/µL
+BN15,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,7.53,,cells/µL,False,,7530,CART and B cell follow up,F21,,đổi cells/mL -> cells/µL
+BN15,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,1.51,,cells/µL,False,,1510,CART and B cell follow up,G21,,đổi cells/mL -> cells/µL
+BN15,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,H21,,đổi cells/mL -> cells/µL
+BN15,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,I21,zero_reported,đổi cells/mL -> cells/µL
+BN15,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.15,,cells/µL,False,,150,CART and B cell follow up,J21,,đổi cells/mL -> cells/µL
+BN15,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.251,,cells/µL,False,,251,CART and B cell follow up,K21,,đổi cells/mL -> cells/µL
+BN15,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,L21,,đổi cells/mL -> cells/µL
+BN15,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,M21,zero_reported,đổi cells/mL -> cells/µL
+BN15,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.0502,,cells/µL,False,,50.2,CART and B cell follow up,N21,,đổi cells/mL -> cells/µL
+BN15,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,O21,zero_reported,đổi cells/mL -> cells/µL
+BN15,NHL,apheresis,,,không rõ ngày,bcell_pb_pct,11.69,,%,False,,11.69,CART and B cell follow up,Q21,,
+BN15,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.47,,%,False,,0.47,CART and B cell follow up,R21,,
+BN15,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.22,,%,False,,0.22,CART and B cell follow up,S21,,
+BN15,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,T21,zero_reported,
+BN15,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,U21,zero_reported,
+BN15,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,V21,zero_reported,
+BN15,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,W21,zero_reported,
+BN15,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,X21,,
+BN15,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,Y21,zero_reported,
+BN15,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,Z21,zero_reported,
+BN15,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,AA21,zero_reported,
+BN15,NHL,D90,90.0,±14,mốc theo lịch,cart_bm,39.23,,cells/µL,False,,39.23,CART and B cell follow up,BF21,,
+BN15,NHL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,2.11,,%,False,,2.11,CART and B cell follow up,BI21,,
+BN15,NHL,baseline,,,,cart_dose,2.17,,triệu tế bào/kg,False,,2.17,Hiệu quảSurvival,I8,,
+BN15,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,0.5348310000000001,,cells/µL,False,,0.5348310000000001,CART and B cell follow up,AC21,,
+BN15,NHL,D7,7.0,±1,mốc theo lịch,cart_pb,705.53125,,cells/µL,False,,705.53125,CART and B cell follow up,AD21,,
+BN15,NHL,D10,10.0,±1,mốc theo lịch,cart_pb,629.31489,,cells/µL,False,,629.31489,CART and B cell follow up,AE21,,
+BN15,NHL,D14,14.0,±2,mốc theo lịch,cart_pb,2277.4954500000003,,cells/µL,False,,2277.4954500000003,CART and B cell follow up,AF21,,
+BN15,NHL,D21,21.0,±2,mốc theo lịch,cart_pb,1629.59808,,cells/µL,False,,1629.59808,CART and B cell follow up,AG21,,
+BN15,NHL,D30,30.0,±2,mốc theo lịch,cart_pb,425.49917999999997,,cells/µL,False,,425.49917999999997,CART and B cell follow up,AH21,,
+BN15,NHL,D60,60.0,±2,mốc theo lịch,cart_pb,14.4396,,cells/µL,False,,14.4396,CART and B cell follow up,AI21,,
+BN15,NHL,D90,90.0,±14,mốc theo lịch,cart_pb,27.73,,cells/µL,False,,27.73,CART and B cell follow up,AJ21,,
+BN15,NHL,D180,180.0,±14,mốc theo lịch,cart_pb,7.82,,cells/µL,False,,7.82,CART and B cell follow up,AK21,,
+BN15,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.2559,,%,False,,0.2559,CART and B cell follow up,AM21,,
+BN15,NHL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,33.4375,,%,False,,33.4375,CART and B cell follow up,AN21,,
+BN15,NHL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,48.7841,,%,False,,48.7841,CART and B cell follow up,AO21,,
+BN15,NHL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,54.3555,,%,False,,54.3555,CART and B cell follow up,AP21,,
+BN15,NHL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,46.2954,,%,False,,46.2954,CART and B cell follow up,AQ21,,
+BN15,NHL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,22.8763,,%,False,,22.8763,CART and B cell follow up,AR21,,
+BN15,NHL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,1.08,,%,False,,1.08,CART and B cell follow up,AS21,,
+BN15,NHL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,2.17,,%,False,,2.17,CART and B cell follow up,AT21,,
+BN15,NHL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,0.63,,%,False,,0.63,CART and B cell follow up,AU21,,
+BN15,NHL,baseline,,,,crs_any,1.0,,0/1,False,,1,Clinical Raw data,AB15,,CRS độ >= 1
+BN15,NHL,baseline,,,,crs_duration,7.0,,ngày,False,,7 ngày,Clinical Raw data,AE15,,
+BN15,NHL,baseline,,,,crs_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AB15,,
+BN15,NHL,baseline,,,,crs_onset_day,1.0,,ngày,False,,D1,Clinical Raw data,AD15,,
+BN15,NHL,baseline,,,,death,0.0,,0/1,False,,có,Hiệu quảSurvival,P8,,
+BN15,NHL,baseline,,,,diagnosis,,NHL,,False,,NHL,Patient info,F10,,
+BN15,NHL,baseline,,,,disease_status,,Refractory,,False,,refact,Hiệu quảSurvival,F8,,
+BN15,NHL,baseline,,,,followup_days,294.0,,ngày,False,,,Hiệu quảSurvival,S8,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN15,NHL,baseline,,,,hospital_stay_post_infusion,21.0,,ngày,False,,,Clinical Raw data,J15:K15,,
+BN15,NHL,baseline,,,,hospital_stay_total,30.0,,ngày,False,,,Clinical Raw data,H15:K15,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN15,NHL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL15,,
+BN15,NHL,baseline,0.0,,baseline (trước truyền),igg,599.0,,mg/dL,False,,599,Hiệu quảSurvival,AA8,,
+BN15,NHL,follow_up,30.0,,ngày đo thực tế,igg,436.0,,mg/dL,False,,23/8/2024: 436,Hiệu quảSurvival,AB8,,
+BN15,NHL,follow_up,62.0,,ngày đo thực tế,igg,398.0,,mg/dL,False,,24/9/2024: 398,Hiệu quảSurvival,AB8,,
+BN15,NHL,follow_up,92.0,,ngày đo thực tế,igg,310.0,,mg/dL,False,,24/10/2024: 310,Hiệu quảSurvival,AB8,,
+BN15,NHL,follow_up,173.0,,ngày đo thực tế,igg,308.0,,mg/dL,False,,13/1/2025: 308,Hiệu quảSurvival,AB8,,
+BN15,NHL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD8,,hồi phục khi IgG > 700 mg/dL
+BN15,NHL,il6_peak,,,không rõ ngày,il6,30.1,,pg/mL,False,,30.1,Clinical Raw data,AI15,,
+BN15,NHL,il6_pre,-1.0,,quy ước D-1,il6,1.5,,pg/mL,True,1.5,< 1.50,Clinical Raw data,AF15,,"dưới ngưỡng phát hiện, lưu giá trị = ngưỡng"
+BN15,NHL,il6_crs_onset,1.0,,ngày khởi phát CRS,il6,19.3,,pg/mL,False,,19.3,Clinical Raw data,AG15,,
+BN15,NHL,il6_crs_end,8.0,,khởi phát + thời gian CRS,il6,1.56,,pg/mL,False,,1.56,Clinical Raw data,AJ15,,
+BN15,NHL,baseline,,,,n_prior_lines,5.0,,phác đồ,False,,5,Hiệu quảSurvival,G8,,
+BN15,NHL,baseline,,,,os_days,294.0,,ngày,False,,,Hiệu quảSurvival,S8,,
+BN15,NHL,baseline,,,,os_event,0.0,,0/1,False,,,Hiệu quảSurvival,R8,,
+BN15,NHL,baseline,,,,outcome_group,,Durable CR,,False,,,Hiệu quảSurvival,K8:N8,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN15,NHL,baseline,,,kiểm duyệt tại ngày khóa số liệu,pfs_days,294.0,,ngày,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN15,NHL,baseline,,,,pfs_event,0.0,,0/1,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN15,NHL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K8,,
+BN15,NHL,D180,180.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,L8,,
+BN15,NHL,baseline,,,,sex,,Female,,False,,Female,Patient info,I10,,
+BN15,NHL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR15,,
+BN15,NHL,baseline,,,,temp_max,38.8,,°C,False,,38.8,Clinical Raw data,AK15,,nhiệt độ cao nhất trong đợt CRS
+BN15,NHL,baseline,,,,tocilizumab,0.0,,0/1,False,,không,Clinical Raw data,AM15,,
+BN15,NHL,baseline,,,,tumor_size_pre,,12x15mm,,False,,"12x15mm
+ ",Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN16,NHL,baseline,,,,age,50.0,,năm,False,,50,Patient info,H11,,
+BN16,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm,17.1,,cells/µL,False,,17100,CART and B cell follow up,AY22,,đổi cells/mL -> cells/µL
+BN16,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.24,,%,False,,0.24,CART and B cell follow up,BC22,,
+BN16,NHL,apheresis,,,không rõ ngày,bcell_pb,141.0,,cells/µL,False,,141000,CART and B cell follow up,E22,,đổi cells/mL -> cells/µL
+BN16,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,0.9520000000000001,,cells/µL,False,,952,CART and B cell follow up,F22,,đổi cells/mL -> cells/µL
+BN16,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,0.312,,cells/µL,False,,312,CART and B cell follow up,G22,,đổi cells/mL -> cells/µL
+BN16,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,H22,zero_reported,đổi cells/mL -> cells/µL
+BN16,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,I22,zero_reported,đổi cells/mL -> cells/µL
+BN16,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,J22,zero_reported,đổi cells/mL -> cells/µL
+BN16,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.050100000000000006,,cells/µL,False,,50.1,CART and B cell follow up,K22,,đổi cells/mL -> cells/µL
+BN16,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.251,,cells/µL,False,,251,CART and B cell follow up,L22,,đổi cells/mL -> cells/µL
+BN16,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.251,,cells/µL,False,,251,CART and B cell follow up,M22,,đổi cells/mL -> cells/µL
+BN16,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.201,,cells/µL,False,,201,CART and B cell follow up,N22,,đổi cells/mL -> cells/µL
+BN16,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,O22,,đổi cells/mL -> cells/µL
+BN16,NHL,apheresis,,,không rõ ngày,bcell_pb_pct,4.17,,%,False,,4.17,CART and B cell follow up,Q22,,
+BN16,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.06,,%,False,,0.06,CART and B cell follow up,R22,,
+BN16,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.14,,%,False,,0.14,CART and B cell follow up,S22,,
+BN16,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,T22,zero_reported,
+BN16,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,U22,zero_reported,
+BN16,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,V22,zero_reported,
+BN16,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,W22,zero_reported,
+BN16,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,X22,,
+BN16,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,Y22,,
+BN16,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,Z22,,
+BN16,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,AA22,,
+BN16,NHL,D90,90.0,±14,mốc theo lịch,cart_bm,15.474549999999999,,cells/µL,False,,15.474549999999999,CART and B cell follow up,BF22,,
+BN16,NHL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,1.6289,,%,False,,1.6289,CART and B cell follow up,BI22,,
+BN16,NHL,baseline,,,,cart_dose,2.0,,triệu tế bào/kg,False,,2,Hiệu quảSurvival,I9,,
+BN16,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,0.01801287,,cells/µL,False,,0.01801287,CART and B cell follow up,AC22,,
+BN16,NHL,D7,7.0,±1,mốc theo lịch,cart_pb,678.7949,,cells/µL,False,,678.7949,CART and B cell follow up,AD22,,
+BN16,NHL,D10,10.0,±1,mốc theo lịch,cart_pb,1825.17,,cells/µL,False,,1825.17,CART and B cell follow up,AE22,,
+BN16,NHL,D14,14.0,±2,mốc theo lịch,cart_pb,412.490295,,cells/µL,False,,412.490295,CART and B cell follow up,AF22,,
+BN16,NHL,D21,21.0,±2,mốc theo lịch,cart_pb,133.709165,,cells/µL,False,,133.709165,CART and B cell follow up,AG22,,
+BN16,NHL,D30,30.0,±2,mốc theo lịch,cart_pb,10.29819,,cells/µL,False,,10.29819,CART and B cell follow up,AH22,,
+BN16,NHL,D60,60.0,±2,mốc theo lịch,cart_pb,2.00889,,cells/µL,False,,2.00889,CART and B cell follow up,AI22,,
+BN16,NHL,D90,90.0,±14,mốc theo lịch,cart_pb,3.42056,,cells/µL,False,,3.42056,CART and B cell follow up,AJ22,,
+BN16,NHL,D180,180.0,±14,mốc theo lịch,cart_pb,0.8,,cells/µL,False,,0.8,CART and B cell follow up,AK22,,
+BN16,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.6849,,%,False,,0.6849,CART and B cell follow up,AM22,,
+BN16,NHL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,50.77,,%,False,,50.77,CART and B cell follow up,AN22,,
+BN16,NHL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,41.5,,%,False,,41.5,CART and B cell follow up,AO22,,
+BN16,NHL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,53.9203,,%,False,,53.9203,CART and B cell follow up,AP22,,
+BN16,NHL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,27.5689,,%,False,,27.5689,CART and B cell follow up,AQ22,,
+BN16,NHL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,1.691,,%,False,,1.691,CART and B cell follow up,AR22,,
+BN16,NHL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,0.3978,,%,False,,0.3978,CART and B cell follow up,AS22,,
+BN16,NHL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,0.6578,,%,False,,0.6578,CART and B cell follow up,AT22,,
+BN16,NHL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,0.15,,%,False,,0.15,CART and B cell follow up,AU22,,
+BN16,NHL,baseline,,,,crs_any,1.0,,0/1,False,,1,Clinical Raw data,AB16,,CRS độ >= 1
+BN16,NHL,baseline,,,,crs_duration,6.0,,ngày,False,,6 ngày,Clinical Raw data,AE16,,
+BN16,NHL,baseline,,,,crs_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AB16,,
+BN16,NHL,baseline,,,,crs_onset_day,1.0,,ngày,False,,D1,Clinical Raw data,AD16,,
+BN16,NHL,baseline,,,,death,0.0,,0/1,False,,có,Hiệu quảSurvival,P9,,
+BN16,NHL,baseline,,,,diagnosis,,NHL,,False,,NHL,Patient info,F11,,
+BN16,NHL,baseline,,,,disease_status,,Relapsed/Refractory,,False,,relap/ refac,Hiệu quảSurvival,F9,,
+BN16,NHL,baseline,,,,followup_days,238.0,,ngày,False,,,Hiệu quảSurvival,S9,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN16,NHL,baseline,,,,hospital_stay_post_infusion,21.0,,ngày,False,,,Clinical Raw data,J16:K16,,
+BN16,NHL,baseline,,,,hospital_stay_total,33.0,,ngày,False,,,Clinical Raw data,H16:K16,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN16,NHL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL16,,
+BN16,NHL,baseline,0.0,,baseline (trước truyền),igg,1031.0,,mg/dL,False,,1031,Hiệu quảSurvival,AA9,,
+BN16,NHL,follow_up,30.0,,ngày đo thực tế,igg,729.0,,mg/dL,False,,18/10/2024: 729,Hiệu quảSurvival,AB9,,
+BN16,NHL,follow_up,61.0,,ngày đo thực tế,igg,450.0,,mg/dL,False,,18/11/2024: 450,Hiệu quảSurvival,AB9,,
+BN16,NHL,follow_up,167.0,,ngày đo thực tế,igg,260.0,,mg/dL,False,,4/3/2025: 260,Hiệu quảSurvival,AB9,,
+BN16,NHL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD9,,hồi phục khi IgG > 700 mg/dL
+BN16,NHL,il6_peak,,,không rõ ngày,il6,1721.0,,pg/mL,False,,1721,Clinical Raw data,AI16,,
+BN16,NHL,il6_pre,-1.0,,quy ước D-1,il6,4.54,,pg/mL,False,,4.54,Clinical Raw data,AF16,,
+BN16,NHL,il6_crs_onset,1.0,,ngày khởi phát CRS,il6,30.5,,pg/mL,False,,30.5,Clinical Raw data,AG16,,
+BN16,NHL,il6_pre_toci,2.0,,khởi phát + giờ dùng Toci,il6,54.2,,pg/mL,False,,54.2,Clinical Raw data,AH16,,
+BN16,NHL,il6_crs_end,7.0,,khởi phát + thời gian CRS,il6,59.7,,pg/mL,False,,59.7,Clinical Raw data,AJ16,,
+BN16,NHL,baseline,,,,n_prior_lines,2.0,,phác đồ,False,,2,Hiệu quảSurvival,G9,,
+BN16,NHL,baseline,,,,os_days,238.0,,ngày,False,,,Hiệu quảSurvival,S9,,
+BN16,NHL,baseline,,,,os_event,0.0,,0/1,False,,,Hiệu quảSurvival,R9,,
+BN16,NHL,baseline,,,,outcome_group,,Durable CR,,False,,,Hiệu quảSurvival,K9:N9,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN16,NHL,baseline,,,kiểm duyệt tại ngày khóa số liệu,pfs_days,238.0,,ngày,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN16,NHL,baseline,,,,pfs_event,0.0,,0/1,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN16,NHL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K9,,
+BN16,NHL,D180,180.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,L9,,
+BN16,NHL,baseline,,,,sex,,Female,,False,,Female,Patient info,I11,,
+BN16,NHL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR16,,
+BN16,NHL,baseline,,,,temp_max,40.2,,°C,False,,40.2,Clinical Raw data,AK16,,nhiệt độ cao nhất trong đợt CRS
+BN16,NHL,baseline,,,,toci_hours_after_crs,24.0,,giờ,False,,24,Clinical Raw data,AO16,,
+BN16,NHL,baseline,,,,tocilizumab,1.0,,0/1,False,,có,Clinical Raw data,AM16,,
+BN16,NHL,baseline,,,,tocilizumab_dose,3.0,,chưa rõ,False,,3,Clinical Raw data,AN16,unit_unclear,file không ghi đơn vị (có thể là số liều)
+BN16,NHL,baseline,,,,tumor_size_pre,,Nil,,False,,Nil,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN17,ALL,baseline,,,,age,27.0,,năm,False,,27,Patient info,H20,conflict,"Patient info=27, Clinical=26, bảng tóm tắt=27; chọn 27 (2/3 nguồn)"
+BN17,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm,8.52,,cells/µL,False,,8520,CART and B cell follow up,AX23,,đổi cells/mL -> cells/µL
+BN17,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm,1.7,,cells/µL,False,,1700,CART and B cell follow up,AY23,,đổi cells/mL -> cells/µL
+BN17,ALL,D180,180.0,±14,mốc theo lịch,bcell_bm,1.53,,cells/µL,False,,1530,CART and B cell follow up,AZ23,,đổi cells/mL -> cells/µL
+BN17,ALL,D30,30.0,±2,mốc theo lịch,bcell_bm_pct,1.02,,%,False,,1.02,CART and B cell follow up,BB23,,
+BN17,ALL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.04,,%,False,,0.04,CART and B cell follow up,BC23,,
+BN17,ALL,D180,180.0,±14,mốc theo lịch,bcell_bm_pct,0.03,,%,False,,0.03,CART and B cell follow up,BD23,,
+BN17,ALL,apheresis,,,không rõ ngày,bcell_pb,41.0,,cells/µL,False,,41000,CART and B cell follow up,E23,,đổi cells/mL -> cells/µL
+BN17,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,F23,zero_reported,đổi cells/mL -> cells/µL
+BN17,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,G23,,đổi cells/mL -> cells/µL
+BN17,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,H23,,đổi cells/mL -> cells/µL
+BN17,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.601,,cells/µL,False,,601,CART and B cell follow up,I23,,đổi cells/mL -> cells/µL
+BN17,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,J23,,đổi cells/mL -> cells/µL
+BN17,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,K23,,đổi cells/mL -> cells/µL
+BN17,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.201,,cells/µL,False,,201,CART and B cell follow up,L23,,đổi cells/mL -> cells/µL
+BN17,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,M23,zero_reported,đổi cells/mL -> cells/µL
+BN17,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.552,,cells/µL,False,,552,CART and B cell follow up,N23,,đổi cells/mL -> cells/µL
+BN17,ALL,D180,180.0,±14,mốc theo lịch,bcell_pb,1.3,,cells/µL,False,,1300,CART and B cell follow up,O23,,đổi cells/mL -> cells/µL
+BN17,ALL,apheresis,,,không rõ ngày,bcell_pb_pct,3.04,,%,False,,3.04,CART and B cell follow up,Q23,,
+BN17,ALL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,R23,zero_reported,
+BN17,ALL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.06,,%,False,,0.06,CART and B cell follow up,S23,,
+BN17,ALL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,T23,,
+BN17,ALL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.08,,%,False,,0.08,CART and B cell follow up,U23,,
+BN17,ALL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,V23,,
+BN17,ALL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.05,,%,False,,0.05,CART and B cell follow up,W23,,
+BN17,ALL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,X23,,
+BN17,ALL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,Y23,zero_reported,
+BN17,ALL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,Z23,,
+BN17,ALL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,AA23,,
+BN17,ALL,pre,0.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,W9,,đổi tỷ lệ -> %
+BN17,ALL,M1,30.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,X9,,đổi tỷ lệ -> %
+BN17,ALL,M3,90.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,Y9,,đổi tỷ lệ -> %
+BN17,ALL,M6,180.0,,mốc theo lịch,blast_bm,0.0,,%,False,,0,Clinical Raw data,Z9,,đổi tỷ lệ -> %
+BN17,ALL,D30,30.0,±2,mốc theo lịch,cart_bm,45.34,,cells/µL,False,,45.34,CART and B cell follow up,BE23,,
+BN17,ALL,D90,90.0,±14,mốc theo lịch,cart_bm,9.76,,cells/µL,False,,9.76,CART and B cell follow up,BF23,,
+BN17,ALL,D180,180.0,±14,mốc theo lịch,cart_bm,1.08,,cells/µL,False,,1.08,CART and B cell follow up,BG23,,
+BN17,ALL,D30,30.0,±2,mốc theo lịch,cart_bm_pct,7.2,,%,False,,7.2,CART and B cell follow up,BH23,,
+BN17,ALL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,0.83,,%,False,,0.83,CART and B cell follow up,BI23,,
+BN17,ALL,D180,180.0,±14,mốc theo lịch,cart_bm_pct,0.33,,%,False,,0.33,CART and B cell follow up,BJ23,,
+BN17,ALL,baseline,,,,cart_dose,2.05,,triệu tế bào/kg,False,,2.05,Hiệu quảSurvival,I18,,
+BN17,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,0.20872459999999998,,cells/µL,False,,0.20872459999999998,CART and B cell follow up,AC23,,
+BN17,ALL,D7,7.0,±1,mốc theo lịch,cart_pb,426.28932000000003,,cells/µL,False,,426.28932000000003,CART and B cell follow up,AD23,,
+BN17,ALL,D10,10.0,±1,mốc theo lịch,cart_pb,160.55963,,cells/µL,False,,160.55963,CART and B cell follow up,AE23,,
+BN17,ALL,D14,14.0,±2,mốc theo lịch,cart_pb,280.449936,,cells/µL,False,,280.449936,CART and B cell follow up,AF23,,
+BN17,ALL,D21,21.0,±2,mốc theo lịch,cart_pb,157.32228099999998,,cells/µL,False,,157.32228099999998,CART and B cell follow up,AG23,,
+BN17,ALL,D30,30.0,±2,mốc theo lịch,cart_pb,46.87,,cells/µL,False,,46.87,CART and B cell follow up,AH23,,
+BN17,ALL,D60,60.0,±2,mốc theo lịch,cart_pb,16.4,,cells/µL,False,,16.4,CART and B cell follow up,AI23,,
+BN17,ALL,D90,90.0,±14,mốc theo lịch,cart_pb,3.53,,cells/µL,False,,3.53,CART and B cell follow up,AJ23,,
+BN17,ALL,D180,180.0,±14,mốc theo lịch,cart_pb,0.8,,cells/µL,False,,0.8,CART and B cell follow up,AK23,,
+BN17,ALL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,0.5626,,%,False,,0.5626,CART and B cell follow up,AM23,,
+BN17,ALL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,37.3938,,%,False,,37.3938,CART and B cell follow up,AN23,,
+BN17,ALL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,41.7038,,%,False,,41.7038,CART and B cell follow up,AO23,,
+BN17,ALL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,63.1644,,%,False,,63.1644,CART and B cell follow up,AP23,,
+BN17,ALL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,32.8439,,%,False,,32.8439,CART and B cell follow up,AQ23,,
+BN17,ALL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,9.19,,%,False,,9.19,CART and B cell follow up,AR23,,
+BN17,ALL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,2.44,,%,False,,2.44,CART and B cell follow up,AS23,,
+BN17,ALL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,1.06,,%,False,,1.06,CART and B cell follow up,AT23,,
+BN17,ALL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,0.24,,%,False,,0.24,CART and B cell follow up,AU23,,
+BN17,ALL,baseline,,,,crs_any,1.0,,0/1,False,,1,Clinical Raw data,AB9,,CRS độ >= 1
+BN17,ALL,baseline,,,,crs_duration,5.0,,ngày,False,,5 ngày,Clinical Raw data,AE9,,
+BN17,ALL,baseline,,,,crs_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AB9,,
+BN17,ALL,baseline,,,,crs_onset_day,1.0,,ngày,False,,D1,Clinical Raw data,AD9,,
+BN17,ALL,baseline,,,,death,0.0,,0/1,False,,có,Hiệu quảSurvival,P18,,
+BN17,ALL,baseline,,,,diagnosis,,ALL,,False,,ALL,Patient info,F20,,
+BN17,ALL,baseline,,,,disease_status,,Relapsed/Refractory,,False,,relap/ refac,Hiệu quảSurvival,F18,,
+BN17,ALL,baseline,,,,followup_days,215.0,,ngày,False,,,Hiệu quảSurvival,S18,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN17,ALL,baseline,,,,hospital_stay_post_infusion,21.0,,ngày,False,,,Clinical Raw data,J9:K9,,
+BN17,ALL,baseline,,,,hospital_stay_total,31.0,,ngày,False,,,Clinical Raw data,H9:K9,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN17,ALL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL9,,
+BN17,ALL,baseline,0.0,,baseline (trước truyền),igg,950.0,,mg/dL,False,,950,Hiệu quảSurvival,AA18,,
+BN17,ALL,follow_up,28.0,,ngày đo thực tế,igg,727.0,,mg/dL,False,,8/11/2024: 727,Hiệu quảSurvival,AB18,,
+BN17,ALL,follow_up,63.0,,ngày đo thực tế,igg,646.0,,mg/dL,False,,13/12/2024: 646,Hiệu quảSurvival,AB18,,
+BN17,ALL,follow_up,176.0,,ngày đo thực tế,igg,336.0,,mg/dL,False,,5/4/2025: 336,Hiệu quảSurvival,AB18,,
+BN17,ALL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD18,,hồi phục khi IgG > 700 mg/dL
+BN17,ALL,il6_peak,,,không rõ ngày,il6,4238.0,,pg/mL,False,,4238,Clinical Raw data,AI9,,
+BN17,ALL,il6_pre,-1.0,,quy ước D-1,il6,2.87,,pg/mL,False,,2.87,Clinical Raw data,AF9,,
+BN17,ALL,il6_crs_onset,1.0,,ngày khởi phát CRS,il6,36.7,,pg/mL,False,,36.7,Clinical Raw data,AG9,,
+BN17,ALL,il6_pre_toci,1.5,,khởi phát + giờ dùng Toci,il6,72.2,,pg/mL,False,,72.2,Clinical Raw data,AH9,,
+BN17,ALL,il6_crs_end,6.0,,khởi phát + thời gian CRS,il6,89.0,,pg/mL,False,,89,Clinical Raw data,AJ9,,
+BN17,ALL,pre,0.0,,mốc theo lịch,mrd,0.0012,,chưa rõ,False,,0.0012,Hiệu quảSurvival,U18,unit_unclear,
+BN17,ALL,baseline,,,,n_prior_lines,3.0,,phác đồ,False,,3,Hiệu quảSurvival,G18,,
+BN17,ALL,baseline,,,,os_days,215.0,,ngày,False,,,Hiệu quảSurvival,S18,,
+BN17,ALL,baseline,,,,os_event,0.0,,0/1,False,,,Hiệu quảSurvival,R18,,
+BN17,ALL,baseline,,,,outcome_group,,Durable CR,,False,,,Hiệu quảSurvival,K18:N18,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN17,ALL,baseline,,,kiểm duyệt tại ngày khóa số liệu,pfs_days,215.0,,ngày,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN17,ALL,baseline,,,,pfs_event,0.0,,0/1,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN17,ALL,D30,30.0,±2,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,J18,,
+BN17,ALL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K18,,
+BN17,ALL,D180,180.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,L18,,
+BN17,ALL,baseline,,,,sex,,Female,,False,,Female,Patient info,I20,,
+BN17,ALL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR9,,
+BN17,ALL,baseline,,,,temp_max,39.4,,°C,False,,39.4,Clinical Raw data,AK9,,nhiệt độ cao nhất trong đợt CRS
+BN17,ALL,baseline,,,,toci_hours_after_crs,12.0,,giờ,False,,12,Clinical Raw data,AO9,,
+BN17,ALL,baseline,,,,tocilizumab,1.0,,0/1,False,,Có,Clinical Raw data,AM9,,
+BN17,ALL,baseline,,,,tocilizumab_dose,4.0,,chưa rõ,False,,4,Clinical Raw data,AN9,unit_unclear,file không ghi đơn vị (có thể là số liều)
+BN17,ALL,baseline,,,,tumor_size_pre,,NA,,False,,NA,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)
+BN18,NHL,baseline,,,,age,42.0,,năm,False,,42,Patient info,H12,,
+BN18,NHL,apheresis,,,không rõ ngày,bcell_bm,74.5,,cells/µL,False,,74500,CART and B cell follow up,AW24,,đổi cells/mL -> cells/µL
+BN18,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm,0.601,,cells/µL,False,,601,CART and B cell follow up,AY24,,đổi cells/mL -> cells/µL
+BN18,NHL,apheresis,,,không rõ ngày,bcell_bm_pct,1.24,,%,False,,1.24,CART and B cell follow up,BA24,,
+BN18,NHL,D90,90.0,±14,mốc theo lịch,bcell_bm_pct,0.02,,%,False,,0.02,CART and B cell follow up,BC24,,
+BN18,NHL,apheresis,,,không rõ ngày,bcell_pb,0.804,,cells/µL,False,,804,CART and B cell follow up,E24,,đổi cells/mL -> cells/µL
+BN18,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb,0.603,,cells/µL,False,,603,CART and B cell follow up,F24,,đổi cells/mL -> cells/µL
+BN18,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb,0.050100000000000006,,cells/µL,False,,50.1,CART and B cell follow up,G24,,đổi cells/mL -> cells/µL
+BN18,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,H24,zero_reported,đổi cells/mL -> cells/µL
+BN18,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,I24,,đổi cells/mL -> cells/µL
+BN18,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,J24,,đổi cells/mL -> cells/µL
+BN18,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb,0.301,,cells/µL,False,,301,CART and B cell follow up,K24,,đổi cells/mL -> cells/µL
+BN18,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,L24,zero_reported,đổi cells/mL -> cells/µL
+BN18,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb,0.1,,cells/µL,False,,100,CART and B cell follow up,M24,,đổi cells/mL -> cells/µL
+BN18,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb,0.651,,cells/µL,False,,651,CART and B cell follow up,N24,,đổi cells/mL -> cells/µL
+BN18,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb,0.0,,cells/µL,False,,0,CART and B cell follow up,O24,zero_reported,đổi cells/mL -> cells/µL
+BN18,NHL,apheresis,,,không rõ ngày,bcell_pb_pct,0.03,,%,False,,0.03,CART and B cell follow up,Q24,,
+BN18,NHL,pre_infusion,0.0,,mốc theo lịch,bcell_pb_pct,0.07,,%,False,,0.07,CART and B cell follow up,R24,,
+BN18,NHL,D3/4,3.5,3–4,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,S24,,
+BN18,NHL,D7,7.0,±1,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,T24,zero_reported,
+BN18,NHL,D10,10.0,±1,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,U24,,
+BN18,NHL,D14,14.0,±2,mốc theo lịch,bcell_pb_pct,0.01,,%,False,,0.01,CART and B cell follow up,V24,,
+BN18,NHL,D21,21.0,±2,mốc theo lịch,bcell_pb_pct,0.02,,%,False,,0.02,CART and B cell follow up,W24,,
+BN18,NHL,D30,30.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,X24,zero_reported,
+BN18,NHL,D60,60.0,±2,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,Y24,zero_reported,
+BN18,NHL,D90,90.0,±14,mốc theo lịch,bcell_pb_pct,0.04,,%,False,,0.04,CART and B cell follow up,Z24,,
+BN18,NHL,D180,180.0,±14,mốc theo lịch,bcell_pb_pct,0.0,,%,False,,0,CART and B cell follow up,AA24,zero_reported,
+BN18,NHL,D90,90.0,±14,mốc theo lịch,cart_bm,4.14,,cells/µL,False,,4.14,CART and B cell follow up,BF24,,
+BN18,NHL,D90,90.0,±14,mốc theo lịch,cart_bm_pct,0.45,,%,False,,0.45,CART and B cell follow up,BI24,,
+BN18,NHL,baseline,,,,cart_dose,1.94,,triệu tế bào/kg,False,,1.94,Hiệu quảSurvival,I10,,
+BN18,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb,2.2078952000000003,,cells/µL,False,,2.2078952000000003,CART and B cell follow up,AC24,,
+BN18,NHL,D7,7.0,±1,mốc theo lịch,cart_pb,297.704547,,cells/µL,False,,297.704547,CART and B cell follow up,AD24,,
+BN18,NHL,D10,10.0,±1,mốc theo lịch,cart_pb,522.393233,,cells/µL,False,,522.393233,CART and B cell follow up,AE24,,
+BN18,NHL,D14,14.0,±2,mốc theo lịch,cart_pb,731.2652159999999,,cells/µL,False,,731.2652159999999,CART and B cell follow up,AF24,,
+BN18,NHL,D21,21.0,±2,mốc theo lịch,cart_pb,357.936852,,cells/µL,False,,357.936852,CART and B cell follow up,AG24,,
+BN18,NHL,D30,30.0,±2,mốc theo lịch,cart_pb,67.26974,,cells/µL,False,,67.26974,CART and B cell follow up,AH24,,
+BN18,NHL,D60,60.0,±2,mốc theo lịch,cart_pb,5.57,,cells/µL,False,,5.57,CART and B cell follow up,AI24,,
+BN18,NHL,D90,90.0,±14,mốc theo lịch,cart_pb,3.14,,cells/µL,False,,3.14,CART and B cell follow up,AJ24,,
+BN18,NHL,D180,180.0,±14,mốc theo lịch,cart_pb,1.2,,cells/µL,False,,1.2,CART and B cell follow up,AK24,,
+BN18,NHL,D3/4,3.5,3–4,mốc theo lịch,cart_pb_pct,3.6676,,%,False,,3.6676,CART and B cell follow up,AM24,,
+BN18,NHL,D7,7.0,±1,mốc theo lịch,cart_pb_pct,67.5067,,%,False,,67.5067,CART and B cell follow up,AN24,,
+BN18,NHL,D10,10.0,±1,mốc theo lịch,cart_pb_pct,76.4851,,%,False,,76.4851,CART and B cell follow up,AO24,,
+BN18,NHL,D14,14.0,±2,mốc theo lịch,cart_pb_pct,80.7136,,%,False,,80.7136,CART and B cell follow up,AP24,,
+BN18,NHL,D21,21.0,±2,mốc theo lịch,cart_pb_pct,47.2836,,%,False,,47.2836,CART and B cell follow up,AQ24,,
+BN18,NHL,D30,30.0,±2,mốc theo lịch,cart_pb_pct,4.9102,,%,False,,4.9102,CART and B cell follow up,AR24,,
+BN18,NHL,D60,60.0,±2,mốc theo lịch,cart_pb_pct,0.54,,%,False,,0.54,CART and B cell follow up,AS24,,
+BN18,NHL,D90,90.0,±14,mốc theo lịch,cart_pb_pct,0.34,,%,False,,0.34,CART and B cell follow up,AT24,,
+BN18,NHL,D180,180.0,±14,mốc theo lịch,cart_pb_pct,0.13,,%,False,,0.13,CART and B cell follow up,AU24,,
+BN18,NHL,baseline,,,,crs_any,1.0,,0/1,False,,1,Clinical Raw data,AB17,,CRS độ >= 1
+BN18,NHL,baseline,,,,crs_duration,5.0,,ngày,False,,5 ngày,Clinical Raw data,AE17,,
+BN18,NHL,baseline,,,,crs_grade,1.0,,độ ASTCT,False,,1,Clinical Raw data,AB17,,
+BN18,NHL,baseline,,,,crs_onset_day,1.0,,ngày,False,,D1,Clinical Raw data,AD17,,
+BN18,NHL,baseline,,,,death,0.0,,0/1,False,,có,Hiệu quảSurvival,P10,,
+BN18,NHL,baseline,,,,diagnosis,,NHL,,False,,NHL,Patient info,F12,,
+BN18,NHL,baseline,,,,disease_status,,Relapsed,,False,,relap,Hiệu quảSurvival,F10,,
+BN18,NHL,baseline,,,,followup_days,182.0,,ngày,False,,,Hiệu quảSurvival,S10,,tính lại = (ngày tử vong hoặc 14/05/2025) − D0; ô gốc là công thức DATEDIF
+BN18,NHL,baseline,,,,hospital_stay_post_infusion,21.0,,ngày,False,,,Clinical Raw data,J17:K17,,
+BN18,NHL,baseline,,,,hospital_stay_total,33.0,,ngày,False,,,Clinical Raw data,H17:K17,,tính từ ngày nhập viện (H) đến ngày ra viện (K)
+BN18,NHL,baseline,,,,icans_grade,0.0,,độ ASTCT,False,,0,Clinical Raw data,AL17,,
+BN18,NHL,baseline,0.0,,baseline (trước truyền),igg,524.0,,mg/dL,False,,524,Hiệu quảSurvival,AA10,,
+BN18,NHL,follow_up,30.0,,ngày đo thực tế,igg,393.0,,mg/dL,False,,13/12/2024: 393,Hiệu quảSurvival,AB10,,
+BN18,NHL,follow_up,58.0,,ngày đo thực tế,igg,350.0,,mg/dL,False,,10/1/2025: 350,Hiệu quảSurvival,AB10,,
+BN18,NHL,follow_up,90.0,,ngày đo thực tế,igg,297.0,,mg/dL,False,,11/2/2025: 297,Hiệu quảSurvival,AB10,,
+BN18,NHL,follow_up,182.0,,ngày đo thực tế,igg,221.0,,mg/dL,False,,14/5/2025: 221,Hiệu quảSurvival,AB10,,
+BN18,NHL,baseline,,,,igg_recovered,0.0,,0/1,False,,không,Hiệu quảSurvival,AD10,,hồi phục khi IgG > 700 mg/dL
+BN18,NHL,il6_peak,,,không rõ ngày,il6,38.6,,pg/mL,False,,38.6,Clinical Raw data,AI17,,
+BN18,NHL,il6_pre,-1.0,,quy ước D-1,il6,1.79,,pg/mL,False,,1.79,Clinical Raw data,AF17,,
+BN18,NHL,il6_crs_onset,1.0,,ngày khởi phát CRS,il6,15.9,,pg/mL,False,,15.9,Clinical Raw data,AG17,,
+BN18,NHL,il6_crs_end,6.0,,khởi phát + thời gian CRS,il6,3.02,,pg/mL,False,,3.02,Clinical Raw data,AJ17,,
+BN18,NHL,baseline,,,,n_prior_lines,2.0,,phác đồ,False,,2,Hiệu quảSurvival,G10,,
+BN18,NHL,baseline,,,,os_days,182.0,,ngày,False,,,Hiệu quảSurvival,S10,,
+BN18,NHL,baseline,,,,os_event,0.0,,0/1,False,,,Hiệu quảSurvival,R10,,
+BN18,NHL,baseline,,,,outcome_group,,Durable CR,,False,,,Hiệu quảSurvival,K10:N10,,Durable CR = lui bệnh và không tái phát đến lần theo dõi cuối
+BN18,NHL,baseline,,,kiểm duyệt tại ngày khóa số liệu,pfs_days,182.0,,ngày,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN18,NHL,baseline,,,,pfs_event,0.0,,0/1,False,,,Hiệu quảSurvival,,,kiểm duyệt tại ngày khóa số liệu
+BN18,NHL,D90,90.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,K10,,
+BN18,NHL,D180,180.0,±14,mốc theo lịch,response,,CR,,False,,CR,Hiệu quảSurvival,L10,,
+BN18,NHL,baseline,,,,sex,,Female,,False,,Female,Patient info,I12,,
+BN18,NHL,baseline,,,,steroid,0.0,,0/1,False,,không,Clinical Raw data,AR17,,
+BN18,NHL,baseline,,,,temp_max,39.8,,°C,False,,39.8,Clinical Raw data,AK17,,nhiệt độ cao nhất trong đợt CRS
+BN18,NHL,baseline,,,,tocilizumab,0.0,,0/1,False,,không,Clinical Raw data,AM17,,
+BN18,NHL,baseline,,,,tumor_size_pre,,Nil,,False,,Nil,Hiệu quảSurvival,,,kích thước khối u lớn nhất trên PET/CT trước điều trị (NHL)

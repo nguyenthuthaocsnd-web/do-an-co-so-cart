@@ -1,0 +1,21 @@
+{
+  "tham_so_phan_phoi": {
+    "ty_le_ALL": 0.5,
+    "ty_le_nam": 0.4375,
+    "ty_le_khang_tri": 0.5,
+    "LOD_IL6": 1.5,
+    "do_muot": 0.45
+  },
+  "he_so_nguy_co": {
+    "chan": -1.78,
+    "bcell": 0.8,
+    "lieu": 0.55,
+    "il6": 0.45,
+    "tuoi": -0.025,
+    "ALL": 0.3,
+    "tuong_tac": 1.7,
+    "nguong_bcell": 1.5,
+    "nguong_igg": 640.0,
+    "do_nhieu": 0.9
+  }
+}

@@ -1,0 +1,19 @@
+﻿patient_id,van_de,cach_xu_ly
+BN03,Mã ghi là BN02 ở 'Clinical Raw data'!C3,Đối chiếu PID 201246602 -> sửa thành BN03
+BN03,Mã ghi là BN02 ở 'Hiệu quảSurvival'!C12,Đối chiếu tên viết tắt và ngày truyền -> sửa thành BN03
+BN03,Ngày truyền ở 'Patient info'!G14 = 2023-04-10 (đảo ngày/tháng),"Dùng 2023-10-04 từ 'Clinical Raw data'!J3, khớp với 'Hiệu quảSurvival'!H12"
+BN08,Ngày truyền ở 'Patient info'!G6 = 2024-12-01 (đảo ngày/tháng),"Dùng 2024-01-12 từ 'Clinical Raw data'!J11, khớp với 'Hiệu quảSurvival'!H4"
+BN09,Ngày truyền ở 'Patient info'!G17 = 2024-06-03 (đảo ngày/tháng),"Dùng 2024-03-06 từ 'Clinical Raw data'!J6, khớp với 'Hiệu quảSurvival'!H15"
+BN11,Ngày truyền ở 'Patient info'!G7 = 2024-03-04 (đảo ngày/tháng),"Dùng 2024-04-03 từ 'Clinical Raw data'!J12, khớp với 'Hiệu quảSurvival'!H5"
+BN12,"Ngày truyền ở 'Patient info'!G19 = 2024-04-25, lệch 1 ngày","Dùng 2024-04-24 từ 'Clinical Raw data'!J8, khớp với 'Hiệu quảSurvival'!H17"
+BN14,Ngày truyền ở 'Patient info'!G9 = 2024-01-07 (đảo ngày/tháng),"Dùng 2024-07-01 từ 'Clinical Raw data'!J14, khớp với 'Hiệu quảSurvival'!H7"
+BN17,Ngày truyền ở 'Patient info'!G20 = 2024-11-10 (đảo ngày/tháng),"Dùng 2024-10-11 từ 'Clinical Raw data'!J9, khớp với 'Hiệu quảSurvival'!H18"
+BN12,"Tuổi mâu thuẫn: Patient info=50, Clinical=40, bảng tóm tắt=50",Chọn 50 (đa số nguồn)
+BN17,"Tuổi mâu thuẫn: Patient info=27, Clinical=26, bảng tóm tắt=27",Chọn 27 (đa số nguồn)
+BN03,"Ngày tái phát mâu thuẫn: Survival=2024-01-03, Clinical=2024-03-01",Clinical!AU3 bị đảo ngày/tháng (2024-03-01)
+BN12,"Ngày tái phát mâu thuẫn: Survival=2024-08-27, Clinical=2024-08-29","Clinical!AU8 ghi 2024-08-29, lệch 2 ngày; dùng sheet Survival"
+BN12,Ngày tử vong mâu thuẫn giữa các ô,"Survival!R=2024-12-13, Clinical!AV=2024-12-13, ghi chú Survival!M=2024-08-10; chọn 2024-12-13 (2 nguồn khớp, và ngày ở ghi chú sớm hơn cả ngày tái phát)"
+BN01,IgG ở 'Hiệu quảSurvival'!AB11: dòng '25/12/2023' không có giá trị,Bỏ qua dòng này
+BN07,IgG ở 'Hiệu quảSurvival'!AB14: năm ghi '26/2/204',Sửa thành năm 2024
+—,3 dòng ở sheet theo dõi tế bào không thuộc nhóm phân tích,"Loại bỏ (1 mẫu sản xuất thử, 2 bệnh nhân có sản phẩm không đạt tiêu chuẩn)"
+—,"Tế bào B ghi theo cells/mL, CAR-T ghi theo cells/µL",Đổi tế bào B sang cells/µL (chia 1000)
