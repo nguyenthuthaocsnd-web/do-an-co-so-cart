@@ -1,0 +1,7 @@
+﻿model,so_lan_chay,phan_ky,grad_norm_lon_nhat,grad_norm_trung_vi,sd_MAE_giua_seed
+GRU,10,0,5.7691,4.8937,0.0269
+Latent ODE-RNN,10,0,5152.2252,127.013,0.0188
+Latent ODE-LSTM,10,0,2605.5695,80.829,0.0221
+Latent ODE-LSTM + GC,10,0,1994.4972,136.3291,0.0587
+Latent ODE-LSTM + thông tin nền,10,0,5704.7631,142.7246,0.0179
+Latent ODE-LSTM + nền + GC,10,0,2396.6572,129.5131,0.0408

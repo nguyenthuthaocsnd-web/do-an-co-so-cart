@@ -1,0 +1,9 @@
+﻿tinh_huong,thay_doi,hieu_MAE,ty_le_du_bao_tot_hon
+full,Thêm gradient clipping,0.0118,0.4438
+full,Thêm thông tin nền,0.0607,0.3875
+full,Thêm cả hai,0.0685,0.3875
+full,RNN → LSTM trong encoder,0.0005,0.525
+missing,Thêm gradient clipping,0.0077,0.4062
+missing,Thêm thông tin nền,0.0602,0.3688
+missing,Thêm cả hai,0.0824,0.3625
+missing,RNN → LSTM trong encoder,-0.003,0.4875
