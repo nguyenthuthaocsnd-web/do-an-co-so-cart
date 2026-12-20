@@ -14,7 +14,9 @@ Nguyễn Thị Thu Thảo - 2413204
 - `08_so_sanh_mo_hinh_mo_phong.ipynb`: phần bổ sung, so sánh 6 mô hình trên dữ liệu mô phỏng
 - `09_hinh_mo_phong.ipynb`: hình 25 đến 28
 - `10_du_lieu_that_ben_ngoai.ipynb`: phần bổ sung, chạy 6 mô hình trên 2 bộ dữ liệu y khoa thật (Diabetes, Breast Cancer Wisconsin) và thí nghiệm cắt xuống 16 bệnh nhân
-- `11_hinh_du_lieu_that.ipynb`: hình 29 và 30
+- `11_hinh_du_lieu_that.ipynb`: hình 27 và 28
+- `12_train_mo_phong_test_that.ipynb`: phần bổ sung, huấn luyện trên dữ liệu mô phỏng rồi kiểm tra trên 16 bệnh nhân thật, theo thiết kế bỏ một ra để không rò rỉ thông tin
+- `13_hinh_mp_that.ipynb`: hình 29
 - `results/`: kết quả từng lần chạy (JSON) của phần tìm hiểu thêm
 - `data/cart_cleaned.csv`: dữ liệu đã làm sạch (dạng dài, 1416 dòng)
 - `data/cleaning_log.csv`: các lỗi đã sửa
@@ -36,6 +38,7 @@ Chạy lại: trong `src/`, `python spiral_experiment.py <rnn|lstm|lstm_gc> <N> 
 `python cart_forecast.py <model> <seed> <full|missing>` (khoảng 1 giờ cho tất cả cấu hình), rồi chạy notebook 06.
 
 Phần bổ sung so sánh mô hình: chạy notebook 07 rồi 08 rồi 09 (khoảng 15 phút), và notebook 10 rồi 11
-(khoảng 15 phút). Hai bộ dữ liệu thật ở notebook 10 lấy từ `sklearn.datasets` nên không cần tải gì thêm.
+(khoảng 15 phút). Hai bộ dữ liệu thật ở notebook 10 lấy từ `sklearn.datasets` nên không cần
+tải gì thêm. Notebook 12 chạy khoảng 7 phút, notebook 13 chỉ vẽ hình nên chạy ngay.
 
 Ghi chú: phần XGBoost đang dùng `GradientBoostingClassifier` của scikit-learn.
