@@ -1,0 +1,26 @@
+{
+  "so_benh_nhan_that": 16,
+  "so_ca_mo_phong": 500,
+  "so_lan_lap": 20,
+  "cach_tot_nhat": {
+    "A. Chỉ 15 bệnh nhân thật": {
+      "mo_hinh": "Decision Tree",
+      "auc": 0.9123
+    },
+    "B. Chỉ 500 ca mô phỏng": {
+      "mo_hinh": "Random Forest",
+      "auc": 0.9115
+    },
+    "C. 15 ca thật + 500 ca mô phỏng": {
+      "mo_hinh": "Gradient Boosting",
+      "auc": 0.9254
+    }
+  },
+  "chenh_lech_ro_ri": {
+    "Logistic Regression": 0.035,
+    "Decision Tree": 0.0083,
+    "Random Forest": -0.0103,
+    "Gradient Boosting": -0.008,
+    "SVM (RBF)": 0.0738
+  }
+}

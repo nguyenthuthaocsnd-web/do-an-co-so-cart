@@ -1,0 +1,16 @@
+cach_huan_luyen,mo_hinh,trung_binh,do_lech,thap_nhat,cao_nhat
+A. Chỉ 15 bệnh nhân thật,Decision Tree,0.9123,0.0365,0.873,0.9444
+A. Chỉ 15 bệnh nhân thật,Gradient Boosting,0.8889,0.0,0.8889,0.8889
+A. Chỉ 15 bệnh nhân thật,Logistic Regression,0.4603,0.0,0.4603,0.4603
+A. Chỉ 15 bệnh nhân thật,Random Forest,0.7107,0.0339,0.6508,0.7619
+A. Chỉ 15 bệnh nhân thật,SVM (RBF),0.2563,0.0837,0.0317,0.381
+B. Chỉ 500 ca mô phỏng,Decision Tree,0.8865,0.0664,0.7302,1.0
+B. Chỉ 500 ca mô phỏng,Gradient Boosting,0.9024,0.0576,0.8095,1.0
+B. Chỉ 500 ca mô phỏng,Logistic Regression,0.6452,0.0603,0.5397,0.7619
+B. Chỉ 500 ca mô phỏng,Random Forest,0.9115,0.0501,0.8016,0.9841
+B. Chỉ 500 ca mô phỏng,SVM (RBF),0.6714,0.0976,0.4921,0.873
+C. 15 ca thật + 500 ca mô phỏng,Decision Tree,0.8972,0.0803,0.7143,1.0
+C. 15 ca thật + 500 ca mô phỏng,Gradient Boosting,0.9254,0.0574,0.8254,1.0
+C. 15 ca thật + 500 ca mô phỏng,Logistic Regression,0.6397,0.0592,0.5397,0.7619
+C. 15 ca thật + 500 ca mô phỏng,Random Forest,0.9107,0.0506,0.8175,0.9841
+C. 15 ca thật + 500 ca mô phỏng,SVM (RBF),0.6643,0.0906,0.4921,0.8492

@@ -1,0 +1,11 @@
+mo_hinh,so_sanh,chenh_lech_auc,p_value
+Logistic Regression,B so với A,0.1849,0.0001
+Logistic Regression,C so với A,0.1794,0.0001
+Decision Tree,B so với A,-0.0258,0.1977
+Decision Tree,C so với A,-0.0151,0.5134
+Random Forest,B so với A,0.2008,0.0001
+Random Forest,C so với A,0.2,0.0001
+Gradient Boosting,B so với A,0.0135,0.5752
+Gradient Boosting,C so với A,0.0365,0.0203
+SVM (RBF),B so với A,0.4151,0.0001
+SVM (RBF),C so với A,0.4079,0.0001

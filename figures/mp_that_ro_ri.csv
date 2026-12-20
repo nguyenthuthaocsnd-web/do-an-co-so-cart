@@ -1,0 +1,6 @@
+mo_hinh,trung_binh,do_lech
+Decision Tree,0.8948,0.107
+Gradient Boosting,0.8944,0.0569
+Logistic Regression,0.6802,0.0538
+Random Forest,0.9012,0.0462
+SVM (RBF),0.7452,0.0567
